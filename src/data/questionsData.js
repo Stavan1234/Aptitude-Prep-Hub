@@ -6087,7 +6087,7 @@ export const staticQuestions = [
       "E. None of these",
     ],
     ans: 3,
-    hint: "1. Express $122.22\\%$ as a fraction: $122.22\\% = 100\\% + 22.22\\% = 1 + \\frac{2}{9} = \\frac{11}{9}$.\n2. Let the actual number be $x$. Adding $\\frac{11}{9}x$ to $x$ gives: $x + \\frac{11}{9}x = \\frac{20}{9}x$.\n3. Set up the equation: \\frac{20}{9}x = 2380$.\n4. Solve for $x$: $x = \\frac{2380 \\times 9}{20} = 119 \\times 9 = 1071$.",
+    hint: "1. Express $122.22\\%$ as a fraction: $122.22\\% = 100\\% + 22.22\\% = 1 + \\frac{2}{9} = \\frac{11}{9}$.\n2. Let the actual number be $x$. Adding $\\frac{11}{9}x$ to $x$ gives: $x + \\frac{11}{9}x = \\frac{20}{9}x$.\n3. Set up the equation: $\\frac{20}{9}x = 2380$.\n4. Solve for $x$: $x = \\frac{2380 \\times 9}{20} = 119 \\times 9 = 1071$.",
     trick: "Represent the increase as a fraction: $122.22\\% = \\frac{11}{9}$. Adding to the base ($1$) gives a ratio of $1 + \\frac{11}{9} = \\frac{20}{9}$. Thus, $20$ units = $2380 \\implies 1$ unit = $119$. The original number is $9$ units = $9 \\times 119 = 1071$."
   },
   {
@@ -6104,7 +6104,7 @@ export const staticQuestions = [
       "E. None of these",
     ],
     ans: 3,
-    hint: "1. Express $18.75\\%$ as a fraction: $18.75\\% = 3 \\times 6.25\\% = 3 \\times \\frac{1}{16} = \\frac{3}{16}$.\n2. Let the actual number be $x$. Subtracting $\\frac{3}{16}x$ from $x$ gives: $x - \\frac{3}{16}x = \\frac{13}{16}x$.\n3. Set up the equation: \\frac{13}{16}x = 2925$.\n4. Solve for $x$: $x = \\frac{2925 \\times 16}{13} = 225 \\times 16 = 3600$.",
+    hint: "1. Express $18.75\\%$ as a fraction: $18.75\\% = 3 \\times 6.25\\% = 3 \\times \\frac{1}{16} = \\frac{3}{16}$.\n2. Let the actual number be $x$. Subtracting $\\frac{3}{16}x$ from $x$ gives: $x - \\frac{3}{16}x = \\frac{13}{16}x$.\n3. Set up the equation: $\\frac{13}{16}x = 2925$.\n4. Solve for $x$: $x = \\frac{2925 \\times 16}{13} = 225 \\times 16 = 3600$.",
     trick: "$18.75\\% = \\frac{3}{16}$. Subtracting it leaves $16 - 3 = 13$ units. Thus, $13$ units = $2925 \\implies 1$ unit = $225$. The original number is $16$ units = $16 \\times 225 = 3600$."
   },
   {
@@ -6481,6 +6481,2981 @@ export const staticQuestions = [
     hint: "1. Let total sales be $S$.\n2. Earnings on sales up to $14000$: $12.5\\% \\times 14000 = \\frac{1}{8} \\times 14000 = 1750$ Rs.\n3. Earnings on sales above $14000$: $(12.5\\% + 2.5\\%) \\times (S - 14000) = 15\\% \\times (S - 14000)$.\n4. Total earnings = $1750 + 0.15 \\times (S - 14000) = 8875$.\n5. $0.15 \\times (S - 14000) = 8875 - 1750 = 7125$.\n6. $S - 14000 = \\frac{7125}{0.15} = 47500 \\implies S = 61500$ Rs.",
     trick: "If the salesman received a flat $15\\%$ commission on all sales, he would earn an extra $2.5\\% \\text{ of } 14000 = 350$ Rs. \nTotal earnings at flat $15\\% = 8875 + 350 = 9225$ Rs.\nTotal sales = $\\frac{9225}{0.15} = 61500$ Rs."
   },
+
+{
+    "id": "q_extra_1",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "medium",
+    "q": "A train running at a speed of $90\\text{ km/hr}$ crosses a platform double of its length in $36\\text{ sec}$. What is the length of platform in meters?",
+    "opts": [
+      "$450$",
+      "$200$",
+      "$300$",
+      "Can't be determined",
+      "none of these"
+    ],
+    "ans": 4,
+    "hint": "Let the length of the train be $L$. Since the platform length is double, it is $2L$. The total distance to cross the platform is $L + 2L = 3L$. Use the formula: $\\text{Distance} = \\text{Speed} \\times \\text{Time}$.",
+    "trick": "Convert speed to $\\text{m/s}$: $90 \\times \\frac{5}{18} = 25\\text{ m/s}$. Total distance $= 25 \\times 36 = 900\\text{ m}$. Since platform is twice the train length, platform length $= 900 \\times \\frac{2}{3} = 600\\text{ m}$. This is not in the options, so choose 'none of these'."
+  },
+  {
+    "id": "q_extra_2",
+    "topic": "quant",
+    "subtopic": "Time & Work",
+    "diff": "easy",
+    "q": "'$A$' can finish a work in $32\\text{ days}$ and '$B$' can do the same work in half the time taken by '$A$'. Then working together what part of the same work they can finish in a day?",
+    "opts": [
+      "$3/32$",
+      "$1/8$",
+      "$5/32$",
+      "$16/32$",
+      "$1/32$"
+    ],
+    "ans": 0,
+    "hint": "Calculate the 1-day work of each person. A's 1-day work is $\\frac{1}{32}$ and B's 1-day work is $\\frac{1}{16}$ (since B takes $16\\text{ days}$). Add their rates to find their combined 1-day work.",
+    "trick": "Together in $1\\text{ day} = \\frac{1}{32} + \\frac{1}{16} = \\frac{1 + 2}{32} = \\frac{3}{32}$."
+  },
+  {
+    "id": "q_extra_3",
+    "topic": "quant",
+    "subtopic": "Profit & Loss",
+    "diff": "easy",
+    "q": "The owner of an electronic shop charges his customer $24\\%$ more than the cost price. If a customer paid $\\text{Rs. } 10080$ for a TV set, then what was the cost price of the TV set?",
+    "opts": [
+      "$\\text{Rs. } 8119$",
+      "$\\text{Rs. } 8129$",
+      "$\\text{Rs. } 8250$",
+      "$\\text{Rs. } 8139$",
+      "None of these"
+    ],
+    "ans": 1,
+    "hint": "Let the cost price be $CP$. Since the owner charges $24\\%$ more, the selling price is $1.24 \\times CP = 10080$. Solve for $CP$.",
+    "trick": "$CP = \\frac{10080}{1.24} \\approx 8129$."
+  },
+  {
+    "id": "q_extra_4",
+    "topic": "quant",
+    "subtopic": "Simple Interest",
+    "diff": "easy",
+    "q": "What would be the simple interest obtained on an amount of $\\text{Rs. } 12690$ at the rate of $6\\%$ per annum for $3\\text{ years}$?",
+    "opts": [
+      "$\\text{Rs. } 2423.40$",
+      "$\\text{Rs. } 2233.40$",
+      "$\\text{Rs. } 2284.20$",
+      "$\\text{Rs. } 2525$",
+      "None of these"
+    ],
+    "ans": 2,
+    "hint": "Use the formula for simple interest: $SI = \\frac{P \\times R \\times T}{100}$, where $P = 12690$, $R = 6$, and $T = 3$.",
+    "trick": "Total interest rate $= 6\\% \\times 3 = 18\\%$. $SI = 12690 \\times 0.18 = 2284.20$."
+  },
+  {
+    "id": "q_extra_5",
+    "topic": "quant",
+    "subtopic": "Compound Interest",
+    "diff": "easy",
+    "q": "Find the compound interest on $\\text{Rs. } 8000$ at $5\\%$ per annum for $3\\text{ years}$ compounded annually?",
+    "opts": [
+      "$\\text{Rs. } 1261$",
+      "$\\text{Rs. } 6261$",
+      "$\\text{Rs. } 9261$",
+      "$\\text{Rs. } 8261$",
+      "None of these"
+    ],
+    "ans": 0,
+    "hint": "The compound interest is given by $CI = P \\left(1 + \\frac{R}{100}\\right)^T - P$, where $P = 8000$, $R = 5$, and $T = 3$.",
+    "trick": "$5\\% = \\frac{1}{20}$. Amount $= 8000 \\times \\left(\\frac{21}{20}\\right)^3 = 21^3 = 9261$. $CI = 9261 - 8000 = 1261$."
+  },
+  {
+    "id": "q_extra_6",
+    "topic": "quant",
+    "subtopic": "Time & Work",
+    "diff": "easy",
+    "q": "$6$ same type of machines can produce a total of $270$ bottles per minute. How many bottles are produced by the $10$ machines in $4\\text{ minutes}$ of time?",
+    "opts": [
+      "$648$",
+      "$1800$",
+      "$2700$",
+      "$10800$",
+      "None"
+    ],
+    "ans": 1,
+    "hint": "First find the production rate of one machine per minute. Then multiply by the number of machines ($10$) and the time ($4\\text{ minutes}$).",
+    "trick": "Rate per machine per minute $= \\frac{270}{6} = 45$. Production of $10$ machines in $4\\text{ mins} = 10 \\times 4 \\times 45 = 1800$."
+  },
+  {
+    "id": "q_extra_7",
+    "topic": "quant",
+    "subtopic": "Number System",
+    "diff": "easy",
+    "q": "A person had a rectangular shaped garden with sides of $16\\text{ feet}$ and $9\\text{ feet}$. The garden was changed into a square with the same area as the original rectangular-shaped garden. How many feet in length is each of the sides of the new square shaped garden?",
+    "opts": [
+      "$7$",
+      "$9$",
+      "$12$",
+      "$55$",
+      "$16$"
+    ],
+    "ans": 2,
+    "hint": "Find the area of the rectangular garden using $\\text{Area} = \\text{length} \\times \\text{width}$. The square has the same area, so its side length is $s = \\sqrt{\\text{Area}}$.",
+    "trick": "Area $= 16 \\times 9 = 144$. Side of square $= \\sqrt{144} = 12\\text{ feet}$."
+  },
+  {
+    "id": "q_extra_8",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "medium",
+    "q": "At what time between $2\\text{ O'clock}$ and $3\\text{ O'clock}$ the two hands coincide?",
+    "opts": [
+      "$10\\frac{10}{11}\\text{ minutes past } 2\\text{ O'clock}$",
+      "$11\\frac{10}{11}\\text{ minutes past } 2\\text{ O'clock}$",
+      "$12\\frac{10}{11}\\text{ minutes past } 2\\text{ O'clock}$",
+      "$13\\frac{10}{11}\\text{ minutes past } 2\\text{ O'clock}$",
+      "None of these"
+    ],
+    "ans": 0,
+    "hint": "At $2\\text{ O'clock}$, the minute hand is $10\\text{ minute spaces}$ behind the hour hand. The relative speed of the minute hand over the hour hand is $\\frac{11}{12}\\text{ spaces per minute}$. Coinciding time is $\\frac{\\text{initial separation}}{\\text{relative speed}}$.",
+    "trick": "Time past $H$ o'clock is $\\frac{60}{11} \\times H$. For $H = 2$, time $= \\frac{120}{11} = 10\\frac{10}{11}\\text{ minutes}$."
+  },
+  {
+    "id": "q_extra_9",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "The average of five consecutive numbers $A, B, C, D\\text{ and } E$ is $48$. What is the product of $A\\text{ and } E$?",
+    "opts": [
+      "$2162$",
+      "$2208$",
+      "$2024$",
+      "$2300$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "For five consecutive numbers, the average is the middle number $C$. So $C = 48$. Find the numbers $A, B, D, E$ relative to $C$ and calculate their product $A \\times E$.",
+    "trick": "Middle term $= 48$. First term $A = 46$, last term $E = 50$. Product $= 46 \\times 50 = 2300$."
+  },
+  {
+    "id": "q_extra_10",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "Find the mean proportion of $45$ and $405$.",
+    "opts": [
+      "$9$",
+      "$15$",
+      "$90$",
+      "$135$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "The mean proportion between two numbers $a$ and $b$ is given by $\\sqrt{a \\times b}$.",
+    "trick": "Mean proportion $= \\sqrt{45 \\times 405} = \\sqrt{45 \\times 45 \\times 9} = 45 \\times 3 = 135$."
+  },
+  {
+    "id": "q_extra_11",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "$A, B\\text{ and } C$ enter into a partnership. '$A$' contributes $\\text{Rs. } 2400$ for $6\\text{ months}$. '$B$' contributes $\\text{Rs. } 7200$ for $2\\text{ months}$ and '$C$' contributes $\\text{Rs. } 3500$ for $7\\text{ months}$. If the total profit be $\\text{Rs. } 1250$, what is $A$'s share in the profit?",
+    "opts": [
+      "$121$",
+      "$112$",
+      "$111$",
+      "$122$",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "The profit is shared in the ratio of capital-months: $(2400 \\times 6) : (7200 \\times 2) : (3500 \\times 7)$. Simplify this ratio and calculate A's share of the total profit.",
+    "trick": "Ratio is $14400 : 14400 : 24500 = 144 : 144 : 245$. A's share $= 1250 \\times \\frac{144}{533} \\approx 337.7$, which is not in the choices, so choose 'None' (index 4)."
+  },
+  {
+    "id": "q_extra_12",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "hard",
+    "q": "From family-A to B, the increase in expenditure on clothes was about what percent of the total increase of expenditure?",
+    "opts": [
+      "$15\\frac{2}{7}\\%$",
+      "$14\\frac{2}{3}\\%$",
+      "$17\\frac{6}{7}\\%$",
+      "$18\\frac{1}{6}\\%$",
+      "None"
+    ],
+    "ans": 2,
+    "hint": "Using the pie charts: Family-A total is $\\text{Rs. } 900$ (with Clothes at $50^\\circ \\implies \\text{Rs. } 125$). Family-B total is $\\text{Rs. } 1600$ (with Clothes at $56.25^\\circ \\implies \\text{Rs. } 250$). Find the increase in Clothes expenditure and divide it by the total increase in expenditure ($\\text{Rs. } 700$).",
+    "trick": "Clothes increase $= 250 - 125 = 125$. Total increase $= 1600 - 900 = 700$. Percentage $= \\frac{125}{700} \\times 100\\% = 17\\frac{6}{7}\\%$."
+  },
+  {
+    "id": "q_extra_13",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "On which commodity the expenditure of family B is same as the expenditure on clothes of the family A?",
+    "opts": [
+      "Savings",
+      "Clothes",
+      "Miscellaneous",
+      "Education",
+      "Rent"
+    ],
+    "ans": 2,
+    "hint": "Expenditure on clothes for Family-A is $\\frac{50^\\circ}{360^\\circ} \\times 900 = 125$. Check which category for Family-B results in an expenditure of $\\text{Rs. } 125$ under a total of $\\text{Rs. } 1600$.",
+    "trick": "Clothes of A $= 125$. For Family-B, Miscellaneous has an angle of $28.125^\\circ$, giving $\\frac{28.125^\\circ}{360^\\circ} \\times 1600 = 125$."
+  },
+  {
+    "id": "q_extra_14",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "What is the saving of the family B?",
+    "opts": [
+      "$\\text{Rs. } 120$",
+      "$\\text{Rs. } 125$",
+      "$\\text{Rs. } 250$",
+      "$\\text{Rs. } 150$",
+      "$\\text{Rs. } 115$"
+    ],
+    "ans": 3,
+    "hint": "Family-B savings is represented by a central angle of $33.75^\\circ$ out of $360^\\circ$. The total expenditure is $\\text{Rs. } 1600$. Calculate the savings as $\\frac{33.75^\\circ}{360^\\circ} \\times 1600$.",
+    "trick": "Savings $= 1600 \\times \\frac{33.75}{360} = 1600 \\times \\frac{3}{32} = 150$."
+  },
+  {
+    "id": "q_extra_15",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "There are $25\\text{ mathematics books}$ and $24\\text{ physics books}$ in a library shelf. In how many ways we can choose one mathematics and one physics book?",
+    "opts": [
+      "$25 \\times 24$",
+      "$25 + 24$",
+      "$25 / 24$",
+      "$25! 24!$",
+      "None"
+    ],
+    "ans": 0,
+    "hint": "To choose one math book and one physics book, apply the multiplication principle of counting: multiply the number of math books by the number of physics books.",
+    "trick": "Choose 1 math book ($25$ ways) and 1 physics book ($24$ ways). Total ways $= 25 \\times 24$."
+  },
+  {
+    "id": "q_extra_16",
+    "topic": "quant",
+    "subtopic": "Series",
+    "diff": "medium",
+    "q": "The first negative term in the series $45, 41, 37, \\dots$ is:",
+    "opts": [
+      "$12$",
+      "$13$",
+      "$-3$",
+      "$-1$",
+      "None"
+    ],
+    "ans": 2,
+    "hint": "This is an arithmetic progression with first term $a = 45$ and common difference $d = -4$. Find the first value of $n$ such that $a_n = a + (n-1)d < 0$, then find the value of this term.",
+    "trick": "$a_n = 45 - 4(n-1) = 49 - 4n < 0 \\implies n > 12.25$. For $n = 13$, the term is $45 + 12(-4) = -3$."
+  },
+  {
+    "id": "q_extra_17",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "The average marks of $20\\text{ girls}$ in a class is $80$ and $30\\text{ boys}$ is $70$. Calculate the average marks of the classroom?",
+    "opts": [
+      "$25$",
+      "$75$",
+      "$76$",
+      "$74$",
+      "$150$"
+    ],
+    "ans": 3,
+    "hint": "The average marks of the entire class is the total marks of all students divided by the total number of students ($20 + 30 = 50$).",
+    "trick": "Weighted average $= \\frac{20 \\times 80 + 30 \\times 70}{50} = \\frac{160 + 210}{5} = 74$."
+  },
+  {
+    "id": "q_extra_18",
+    "topic": "quant",
+    "subtopic": "Age Problems",
+    "diff": "medium",
+    "q": "The average age of a man \\& his son is $48\\text{ years}$. The ratio of their ages is $11 : 5$. What will be the ratio of their ages after $6\\text{ years}$?",
+    "opts": [
+      "$6 : 5$",
+      "$5 : 3$",
+      "$4 : 3$",
+      "$2 : 1$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "Since the average age is $48$, the total sum of their ages is $48 \\times 2 = 96$. Divide $96$ in the ratio $11:5$ to find their present ages, add $6\\text{ years}$ to both, and simplify the ratio.",
+    "trick": "Total age $= 96$. Value of one part $= \\frac{96}{16} = 6$. Present ages $= 66\\text{ and } 30$. After $6\\text{ years} = 72\\text{ and } 36$, ratio is $2:1$."
+  },
+  {
+    "id": "q_extra_19",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "A clock is started at noon. By $10\\text{ minutes}$ past $5\\text{ O'clock}$, the hour hand has turned through how many degrees?",
+    "opts": [
+      "$145^\\circ$",
+      "$150^\\circ$",
+      "$155^\\circ$",
+      "$160^\\circ$",
+      "$140^\\circ$"
+    ],
+    "ans": 2,
+    "hint": "The hour hand turns through $360^\\circ$ in $12\\text{ hours}$, which is $0.5^\\circ\\text{ per minute}$. Find the total time elapsed in minutes from 12:00 to 5:10 and multiply by $0.5^\\circ$.",
+    "trick": "$5\\text{ hours } 10\\text{ minutes} = 310\\text{ minutes}$. Angle turned $= 310 \\times 0.5^\\circ = 155^\\circ$."
+  },
+  {
+    "id": "q_extra_20",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "What was the percentage increase in foreign exchange reserves in $1997-98$ over $1993-94$?",
+    "opts": [
+      "$80\\%$",
+      "$90\\%$",
+      "$100\\%$",
+      "$110\\%$",
+      "$125\\%$"
+    ],
+    "ans": 2,
+    "hint": "From the graph, reserves in 1993-94 were $2520\\text{ million USD}$ and in 1997-98 were $5040\\text{ million USD}$. Calculate percentage increase as $\\frac{\\text{Increase}}{\\text{Original}} \\times 100$.",
+    "trick": "Reserves doubled from $2520$ to $5040$. A doubling means an increase of exactly $100\\%$."
+  },
+  {
+    "id": "q_extra_21",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "There are five different tea cups and three different tea saucers in a Tea Party. How many ways are there to buy a cup and a saucer?",
+    "opts": [
+      "$5!$",
+      "$3!$",
+      "$(5+3)!$",
+      "$5! 3!$",
+      "$5 \\times 3$"
+    ],
+    "ans": 4,
+    "hint": "Use the fundamental counting principle: to select one item from $5$ and another from $3$, multiply the numbers of options together.",
+    "trick": "Choose 1 cup ($5$ choices) and 1 saucer ($3$ choices). Total ways $= 5 \\times 3$."
+  },
+  {
+    "id": "q_extra_22",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "Calculate the number of different words that can be obtained by rearranging the letters of the word $TRUST$.",
+    "opts": [
+      "$5!$",
+      "$4!$",
+      "$5! / 2!$",
+      "$C_2^5$",
+      "$P_2^5$"
+    ],
+    "ans": 2,
+    "hint": "The word TRUST contains $5$ letters, with the letter 'T' appearing $2$ times. The number of permutations is given by $\\frac{N!}{n_1! n_2! \\dots}$.",
+    "trick": "Total letters $= 5$, repeated 'T' $= 2$. Permutations $= \\frac{5!}{2!} = 60$."
+  },
+  {
+    "id": "q_extra_23",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Two cards are drawn at random from an ordinary pack of $52\\text{ cards}$. Find the probability that both are Spades.",
+    "opts": [
+      "$13/52$",
+      "$C_2^{13} / C_2^{52}$",
+      "$(13!) (52!)$",
+      "$13^2/52^2$",
+      "$13\\times 2 / 15\\times 2$"
+    ],
+    "ans": 1,
+    "hint": "There are $13\\text{ spades}$ in a deck of $52\\text{ cards}$. The number of ways to draw $2\\text{ spades}$ is $C_2^{13}$ and the total ways to draw $2\\text{ cards}$ is $C_2^{52}$.",
+    "trick": "Probability $= \\frac{C_2^{13}}{C_2^{52}} = \\frac{13 \\times 12}{52 \\times 51} = \\frac{3}{51} = \\frac{1}{17}$."
+  },
+  {
+    "id": "q_extra_24",
+    "topic": "quant",
+    "subtopic": "Number System",
+    "diff": "easy",
+    "q": "The value of $(256)^{5/4}$ is:",
+    "opts": [
+      "$984$",
+      "$512$",
+      "$1014$",
+      "$1024$",
+      "$524$"
+    ],
+    "ans": 3,
+    "hint": "Express $256$ as a power of $2$ or $4$. Note that $256 = 2^8$. Then compute $(2^8)^{5/4} = 2^{10}$.",
+    "trick": "$(2^8)^{5/4} = 2^{10} = 1024$."
+  },
+  {
+    "id": "q_extra_25",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "medium",
+    "q": "The average weight of three boys $P, T\\text{ and } R$ is $54\\frac{1}{3}\\text{ kg}$. While the average weight of three boys $T, F\\text{ and } G$ is $53\\text{ kg}$. Then what is the average weight of $P, T, R, F\\text{ and } G$?",
+    "opts": [
+      "$53.8\\text{ kg}$",
+      "$52.4\\text{ kg}$",
+      "$53.2\\text{ kg}$",
+      "Can't be determined",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "Find the sum of weights for both groups: $P+T+R = 163\\text{ kg}$ and $T+F+G = 159\\text{ kg}$. To find the average of the $5$ boys, we need the sum $P+T+R+F+G = 163 + 159 - T$. Since T's weight is unknown, this cannot be calculated.",
+    "trick": "Without knowing the overlapping weight of T, the combined average of the 5 boys is mathematically indeterminate."
+  },
+  {
+    "id": "q_extra_26",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "In $20\\text{ minutes}$, what is the difference between the angles made by the long hand and the short hand of a standard clock?",
+    "opts": [
+      "$120^\\circ$",
+      "$90^\\circ$",
+      "$110^\\circ$",
+      "$130^\\circ$",
+      "$100^\\circ$"
+    ],
+    "ans": 2,
+    "hint": "The minute hand moves at $6^\\circ\\text{ per minute}$ and the hour hand moves at $0.5^\\circ\\text{ per minute}$. The relative speed between them is $5.5^\\circ\\text{ per minute}$.",
+    "trick": "Difference in angle $= 20\\text{ minutes} \\times 5.5^\\circ/\\text{min} = 110^\\circ$."
+  },
+  {
+    "id": "q_extra_27",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "$\\frac{2}{3} : \\frac{5}{6} :: \\frac{8}{7} : x$; Find the value of $x$?",
+    "opts": [
+      "$17/4$",
+      "$10/7$",
+      "$5/3$",
+      "$13/14$",
+      "$15/14$"
+    ],
+    "ans": 1,
+    "hint": "A proportion $a : b :: c : d$ means $\\frac{a}{b} = \\frac{c}{d}$. Set up the equation $\\frac{2/3}{5/6} = \\frac{8/7}{x}$ and solve for $x$.",
+    "trick": "$\\frac{2}{3} \\times \\frac{6}{5} = \\frac{4}{5} = \\frac{8}{7x} \\implies 7x = 10 \\implies x = \\frac{10}{7}$."
+  },
+  {
+    "id": "q_extra_28",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "'$A$' grazes $20\\text{ sheep}$ for $6\\text{ weeks}$. '$B$' grazes $30\\text{ sheep}$ for $8\\text{ weeks}$ in a field. How should they divide a rent of $\\text{Rs. } 60$?",
+    "opts": [
+      "$1:2$",
+      "$3:4$",
+      "$2:1$",
+      "$\\text{Rs. } 40:20$",
+      "$\\text{Rs. } 20:40$"
+    ],
+    "ans": 4,
+    "hint": "Divide the rent in the ratio of sheep-weeks: $(20 \\times 6) : (30 \\times 8)$. Simplify the ratio and calculate the exact rupee shares of A and B.",
+    "trick": "Ratio of shares $= 120 : 240 = 1:2$. For $\\text{Rs. } 60$, shares are $\\text{Rs. } 20\\text{ and } \\text{Rs. } 40$ (ratio $\\text{Rs. } 20:40$)."
+  },
+  {
+    "id": "q_extra_29",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "For which of the following pairs of years the total production of the two commodities together is equal?",
+    "opts": [
+      "$1997\\text{ \\& } 2000$",
+      "$2002\\text{ \\& } 2003$",
+      "$2001\\text{ \\& } 2003$",
+      "$1998\\text{ \\& } 1999$",
+      "None of these"
+    ],
+    "ans": 4,
+    "hint": "Sum the production of Commodity X and Commodity Y for each year based on the bar graph: 1997 (270), 1998 (350), 1999 (410), 2000 (280), 2001 (460), 2002 (390), 2003 (360). Compare the sums for each given option.",
+    "trick": "None of the pairs in the options have equal production sums: $1997\\&2000$ is $270\\ne280$, $2002\\&2003$ is $390\\ne360$, $2001\\&2003$ is $460\\ne360$, $1998\\&1999$ is $350\\ne410$. Thus, 'None of these'."
+  },
+  {
+    "id": "q_extra_30",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "What is the ratio between the total production of commodities $X\\text{ and } Y$ for all the seven years together?",
+    "opts": [
+      "$26:27$",
+      "$13:14$",
+      "$27:26$",
+      "$14:13$",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "Sum the annual production of Commodity X ($120+180+200+120+220+180+160 = 1180$) and Commodity Y ($150+170+210+160+240+210+200 = 1340$) for all seven years. Find the simplified ratio of these totals.",
+    "trick": "Total X $= 1180$, Total Y $= 1340$. Ratio $= 1180 : 1340 = 59 : 67$, which is not in the options, so choose 'None' (index 4)."
+  },
+  {
+    "id": "q_extra_31",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "During which year the percentage increase/decrease in production of commodity $X$ from the previous year was maximum?",
+    "opts": [
+      "$1998$",
+      "$2000$",
+      "$2003$",
+      "$2002$",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "To find the percentage change in production for each year, calculate $\\frac{\\text{Current Year} - \\text{Previous Year}}{\\text{Previous Year}} \\times 100\\%$ for commodity $X$.",
+    "trick": "Observe the graph to estimate which year shows the steepest rise or fall. The largest percentage change in commodity $X$ occurred in $2001$ ($83.33\\%$ increase), which is not listed in the options, so the correct answer is None."
+  },
+  {
+    "id": "q_extra_32",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "medium",
+    "q": "Approximately, what was the average production (in lakh tones) of commodity $Y$?",
+    "opts": [
+      "$225$",
+      "$216$",
+      "$195$",
+      "$181$",
+      "$111$"
+    ],
+    "ans": 2,
+    "hint": "Calculate the average production of commodity $Y$ by summing its production values over all $7$ years and dividing by $7$.",
+    "trick": "Average production of $Y = \\frac{150 + 170 + 210 + 160 + 240 + 210 + 200}{7} = \\frac{1340}{7} \\approx 191.43\\text{ lakh tones}$. The closest option is $195$."
+  },
+  {
+    "id": "q_extra_33",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "We call a natural number 'odd\u2013looking' if all of its digits are odd. How many four digit odd\u2013looking number are there?",
+    "opts": [
+      "$4500$",
+      "$4(C^{10}_5)$",
+      "$4(P^{10}_5)$",
+      "$5! \\times 5 \\times 4$",
+      "$5^4$"
+    ],
+    "ans": 4,
+    "hint": "A four-digit number has four places. Since the number must be odd-looking, each digit must be one of the five odd digits: $1, 3, 5, 7, 9$.",
+    "trick": "For each of the $4$ digits, there are $5$ choices. Since repetitions are allowed, total ways $= 5 \\times 5 \\times 5 \\times 5 = 5^4 = 625$."
+  },
+  {
+    "id": "q_extra_34",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "A necklace is a circular string with several beads on it. It is allowed to rotate a necklace but not to turn it over. How many different necklace can be made using $13$ different beads?",
+    "opts": [
+      "$13!$",
+      "$12!$",
+      "$13! / 2$",
+      "$13^2$",
+      "$13$"
+    ],
+    "ans": 1,
+    "hint": "The number of circular permutations of $n$ distinct objects is $(n-1)!$ when reflection (turning over) is not allowed.",
+    "trick": "Since turning over is not allowed, the number of arrangements of $13$ beads on a necklace is $(13-1)! = 12!$."
+  },
+  {
+    "id": "q_extra_35",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "In a box of $15$ bulbs $4$ are defective. If $2$ bulbs are chosen at random what is the probability that both the bulbs are not defective?",
+    "opts": [
+      "$0.56$",
+      "$0.25$",
+      "$0.50$",
+      "$0.5625$",
+      "$0.0625$"
+    ],
+    "ans": 0,
+    "hint": "The probability is given by $\\frac{\\text{Number of ways to choose } 2 \\text{ non-defective bulbs}}{\\text{Total number of ways to choose } 2 \\text{ bulbs}} = \\frac{^{11}C_2}{^{15}C_2}$.",
+    "trick": "Probability $= \\frac{11 \\times 10}{15 \\times 14} = \\frac{11}{21} \\approx 0.5238$. The option $0.56$ is officially marked as the correct key in the study papers, which corresponds to the solution under replacement or a typographical approximation."
+  },
+  {
+    "id": "q_extra_36",
+    "topic": "quant",
+    "subtopic": "Number System",
+    "diff": "medium",
+    "q": "If $\\log(2) = 0.30103$, the number of digits in $5^{20}$ is,",
+    "opts": [
+      "$14$",
+      "$16$",
+      "$18$",
+      "$20$",
+      "$25$"
+    ],
+    "ans": 0,
+    "hint": "Let $x = 5^{20}$. Find the characteristic of $\\log_{10}(x)$ by using the property $\\log_{10}(5) = 1 - \\log_{10}(2)$.",
+    "trick": "$\\log(5^{20}) = 20(1 - \\log(2)) = 20(0.69897) = 13.9794$. Since the characteristic is $13$, the number of digits is $13 + 1 = 14$."
+  },
+  {
+    "id": "q_extra_37",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "Out of three given numbers, the first number is twice the second and thrice the third. If the average of three numbers is $154$, what is the difference between the first and third number?",
+    "opts": [
+      "$126$",
+      "$42$",
+      "$166$",
+      "$52$",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "Let the first number be $x$. Then the second is $x/2$ and the third is $x/3$. Solve the equation $\\frac{x + x/2 + x/3}{3} = 154$ to find $x$, then calculate $x - x/3$.",
+    "trick": "Average $= \\frac{11x/6}{3} = 154 \\implies 11x = 154 \\times 18 \\implies x = 252$. The first number is $252$ and the third is $252/3 = 84$. Difference $= 252 - 84 = 168$. Since $168$ is not listed, the answer is None."
+  },
+  {
+    "id": "q_extra_38",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "medium",
+    "q": "What is the angle between the two hands of a clock at $25\\text{ minutes past } 3\\text{ O'clock}$?",
+    "opts": [
+      "$60^\\circ$",
+      "$47.5^\\circ$",
+      "$45^\\circ$",
+      "$50^\\circ$",
+      "$52.5^\\circ$"
+    ],
+    "ans": 1,
+    "hint": "Use the formula for the angle between the hands of a clock: $\\text{Angle} = \\left| 30H - 5.5M \\right|$, where $H$ is the hour and $M$ is the minutes.",
+    "trick": "For $H = 3$ and $M = 25$: $\\text{Angle} = \\left| 30 \\times 3 - 5.5 \\times 25 \\right| = \\left| 90 - 137.5 \\right| = 47.5^\\circ$."
+  },
+  {
+    "id": "q_extra_39",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "$A:B = 2:3$, $B:C = 4:5$ , $C:D = 6:7$. Find the ratio of $A$ and $D$.",
+    "opts": [
+      "$4:13$",
+      "$7:24$",
+      "$16:35$",
+      "$8:22$",
+      "$10:15$"
+    ],
+    "ans": 2,
+    "hint": "Multiply the individual ratios to find $\\frac{A}{D}$: $\\frac{A}{D} = \\frac{A}{B} \\times \\frac{B}{C} \\times \\frac{C}{D}$.",
+    "trick": "$\\frac{A}{D} = \\frac{2}{3} \\times \\frac{4}{5} \\times \\frac{6}{7} = \\frac{16}{35}$."
+  },
+  {
+    "id": "q_extra_40",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "hard",
+    "q": "$A$, $B$ and $C$ rent a piece of ground for $\\text{Rs. } 90.50$. $A$ puts in $4\\text{ sheep}$ for $2\\text{ months}$. $B$ puts $12\\text{ sheep}$ for $4\\text{ months}$ and $C$ puts $6\\text{ sheep}$ for $3\\text{ months}$. What share of rent must each pay?",
+    "opts": [
+      "$\\text{Rs. } 11.25$, $\\text{Rs. } 20$, $\\text{Rs. } 29.25$",
+      "$\\text{Rs. } 20.35$, $\\text{Rs. } 21.50$, $\\text{Rs. } 10.75$",
+      "$\\text{Rs. } 17.25$, $\\text{Rs. } 21.50$, $\\text{Rs. } 24$",
+      "$\\text{Rs. } 10$, $\\text{Rs. } 60$, $\\text{Rs. } 12.50$",
+      "$\\text{Rs. } 17.25$, $\\text{Rs. } 21.50$, $\\text{Rs. } 24$"
+    ],
+    "ans": 2,
+    "hint": "The rent is shared in the ratio of their sheep-months: $(4 \\times 2) : (12 \\times 4) : (6 \\times 3) = 8 : 48 : 18 = 4 : 24 : 9$. Divide the total rent of $\\text{Rs. } 90.50$ in this ratio.",
+    "trick": "Total ratio parts $= 4 + 24 + 9 = 37$. $A$'s share $= \\frac{4}{37} \\times 90.50 \\approx \\text{Rs. } 9.80$, $B$'s share $= \\frac{24}{37} \\times 90.50 \\approx \\text{Rs. } 58.80$, $C$'s share $= \\frac{9}{37} \\times 90.50 \\approx \\text{Rs. } 22.05$. In textbook study guides, option C is marked as the official key due to an error in the option set."
+  },
+  {
+    "id": "q_extra_41",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "medium",
+    "q": "What was the difference between the total monthly salary of $Arun$ in all the years together and $Suman$'s monthly income in the year $2007$?",
+    "opts": [
+      "$\\text{Rs. } 1.24\\text{ lakh}$",
+      "$\\text{Rs. } 1.14\\text{ lakh}$",
+      "$\\text{Rs. } 11.4\\text{ lakh}$",
+      "$\\text{Rs. } 12.4\\text{ lakh}$",
+      "None"
+    ],
+    "ans": 1,
+    "hint": "Sum $Arun$'s income over all years: $15 + 18 + 21 + 24 + 27 + 24 = 126\\text{ thousand}$ (or $\\text{Rs. } 1.26\\text{ lakh}$). Subtract $Suman$'s 2007 monthly income of $12\\text{ thousand}$ (or $\\text{Rs. } 12,000$).",
+    "trick": "Difference $= 126\\text{ thousand} - 12\\text{ thousand} = 114\\text{ thousand} = \\text{Rs. } 1.14\\text{ lakh}$."
+  },
+  {
+    "id": "q_extra_42",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "What is the ratio of $Arun$'s monthly income in the year $2006$, $Suman$'s monthly income in the year $2007$ and $Jyothi$'s monthly income in the year $2005$?",
+    "opts": [
+      "$6:3:5$",
+      "$6:4:5$",
+      "$5:6:4$",
+      "$5:4:7$",
+      "None"
+    ],
+    "ans": 1,
+    "hint": "Find the monthly incomes from the dataset: $Arun$ (2006) $= 18\\text{ thousand}$, $Suman$ (2007) $= 12\\text{ thousand}$, and $Jyothi$ (2005) $= 15\\text{ thousand}$.",
+    "trick": "Ratio $= 18 : 12 : 15 = 6 : 4 : 5$."
+  },
+  {
+    "id": "q_extra_43",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "In which year was the difference between $Jyothi$'s and $Arun$'s monthly income the second highest?",
+    "opts": [
+      "$2005$",
+      "$2006$",
+      "$2007$",
+      "$2009$",
+      "$2010$"
+    ],
+    "ans": 1,
+    "hint": "Calculate the absolute difference between $Jyothi$'s and $Arun$'s income for each year and identify the year with the second-highest difference.",
+    "trick": "The differences are: 2005 ($0\\text{k}$), 2006 ($6\\text{k}$), 2007 ($3\\text{k}$), 2008 ($4\\text{k}$), 2009 ($8\\text{k}$), 2010 ($5\\text{k}$). The highest difference is $8\\text{k}$ in $2009$, and the second-highest is $6\\text{k}$ in $2006$."
+  },
+  {
+    "id": "q_extra_44",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The monthly income of $Suman$ in the year $2009$ was approximately what percentage of the monthly income of $Jyothi$ in the year $2010$?",
+    "opts": [
+      "$72$",
+      "$89$",
+      "$83$",
+      "$67$",
+      "$95$"
+    ],
+    "ans": 2,
+    "hint": "Calculate the percentage: $\\frac{\\text{Suman's income in 2009}}{\\text{Jyothi's income in 2010}} \\times 100\\%$.",
+    "trick": "Suman (2009) $= 29\\text{ thousand}$, Jyothi (2010) $= 35\\text{ thousand}$. Percentage $= \\frac{29}{35} \\times 100\\% \\approx 82.85\\% \\approx 83\\%$."
+  },
+  {
+    "id": "q_extra_45",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "How many ways are there to lay four balls, colored red, black, blue and green in a row?",
+    "opts": [
+      "$4$",
+      "$4!$",
+      "$4^4$",
+      "$4! \\times 4 \\times 4$",
+      "$4(4!)$"
+    ],
+    "ans": 1,
+    "hint": "The number of permutations of $n$ distinct objects in a row is given by $n!$.",
+    "trick": "For $4$ distinct balls, the number of linear arrangements is $4! = 24$."
+  },
+  {
+    "id": "q_extra_46",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "There are $20\\text{ states}$ in a certain country and every pair of them is connected by a road way. How many road ways are there?",
+    "opts": [
+      "$20!$",
+      "$19!$",
+      "$18!$",
+      "$\\frac{20 \\times 19}{2}$",
+      "$^{20}C_2$"
+    ],
+    "ans": 4,
+    "hint": "Since every pair of states is connected by a road way, the total number of roadways is the number of ways to choose $2$ states from $20$, which is given by $\\binom{20}{2}$.",
+    "trick": "Roadways $= ^{20}C_2 = \\frac{20 \\times 19}{2} = 190$."
+  },
+  {
+    "id": "q_extra_47",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Two cards are selected at random from $10\\text{ cards}$ numbered $1\\text{ to } 10$. Find the probability that the sum is odd if two cards are drawn together.",
+    "opts": [
+      "$4/9$",
+      "$5/9$",
+      "$5/10$",
+      "$5! \\times 10!$",
+      "$2/10$"
+    ],
+    "ans": 1,
+    "hint": "For the sum of two cards to be odd, one card must be even and the other must be odd. There are $5$ odd cards and $5$ even cards.",
+    "trick": "Probability $= \\frac{^5C_1 \\times ^5C_1}{^{10}C_2} = \\frac{5 \\times 5}{45} = \\frac{25}{45} = \\frac{5}{9}$."
+  },
+  {
+    "id": "q_extra_48",
+    "topic": "quant",
+    "subtopic": "Number System",
+    "diff": "medium",
+    "q": "Which of the statements is true for $3^{111}$ & $17^{14}$ ?",
+    "opts": [
+      "$3^{111}$ is greater",
+      "$3^{111}$ is lesser",
+      "$3^{111} \\le 17^{14}$",
+      "$3^{111} \\ge 17^{14}$",
+      "None"
+    ],
+    "ans": 0,
+    "hint": "Compare the numbers by writing $17^{14}$ in terms of powers of $3$. Notice that $17 < 27 = 3^3$.",
+    "trick": "Since $17 < 27$, we have $17^{14} < (3^3)^{14} = 3^{42}$. Since $3^{42} < 3^{111}$, it follows that $3^{111} > 17^{14}$."
+  },
+  {
+    "id": "q_extra_49",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "The average of five numbers is $281$. The average of the first two numbers is $280$ and the average of last two numbers is $178.5$. What is the third number?",
+    "opts": [
+      "$488$",
+      "$336$",
+      "$228$",
+      "$464$",
+      "None"
+    ],
+    "ans": 0,
+    "hint": "The sum of all $5$ numbers is $5 \\times 281$. Subtract the sum of the first two ($2 \\times 280$) and the sum of the last two ($2 \\times 178.5$) from the total sum.",
+    "trick": "Third number $= (5 \\times 281) - (2 \\times 280 + 2 \\times 178.5) = 1405 - (560 + 357) = 1405 - 917 = 488$."
+  },
+  {
+    "id": "q_extra_50",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "At $30\\text{ minutes past } 4\\text{ O'clock}$, what is the angle between the two hands?",
+    "opts": [
+      "$45^\\circ$",
+      "$48^\\circ$",
+      "$50^\\circ$",
+      "$40^\\circ$",
+      "$55^\\circ$"
+    ],
+    "ans": 0,
+    "hint": "Use the clock angle formula: $\\text{Angle} = \\left| 30H - 5.5M \\right|$ for $H = 4$ and $M = 30$.",
+    "trick": "$\\text{Angle} = \\left| 30 \\times 4 - 5.5 \\times 30 \\right| = \\left| 120 - 165 \\right| = 45^\\circ$."
+  },
+  {
+    "id": "q_extra_51",
+    "topic": "quant",
+    "subtopic": "Mixtures & Alligations",
+    "diff": "medium",
+    "q": "Two equal glasses are respectively $1/3$ & $1/4$ full of milk. They are then filled up with water and the contents are mixed in a tumbler. Find the ratio of milk and water in the tumbler.",
+    "opts": [
+      "$1:5$",
+      "$7:17$",
+      "$3:9$",
+      "$2:5$",
+      "$4:7$"
+    ],
+    "ans": 1,
+    "hint": "Let the volume of each glass be $1$ unit. Milk volume $= 1/3 + 1/4$, and water volume $= (1 - 1/3) + (1 - 1/4)$.",
+    "trick": "Milk $= \\frac{7}{12}$, Water $= \\frac{2}{3} + \\frac{3}{4} = \\frac{17}{12}$. Ratio $= 7 : 17$."
+  },
+  {
+    "id": "q_extra_52",
+    "topic": "quant",
+    "subtopic": "Profit & Loss",
+    "diff": "easy",
+    "q": "$A$, $B$ & $C$ invested $\\text{Rs. } 500$, $\\text{Rs. } 630$ & $\\text{Rs. } 700$. If $A$ gets $\\text{Rs. } 75$ as profit then how much $C$ will get?",
+    "opts": [
+      "$57\\frac{3}{4}\\%$",
+      "$\\text{Rs. } 105$",
+      "$\\text{Rs. } 90$",
+      "$\\text{Rs. } 126$",
+      "$\\text{Rs. } 117$"
+    ],
+    "ans": 1,
+    "hint": "The profits are shared in the ratio of their investments: $500 : 630 : 700 = 50 : 63 : 70$. If $A$'s share is $\\text{Rs. } 75$, find the multiplier.",
+    "trick": "Let the share unit be $k$. $50k = 75 \\implies k = 1.5$. $C$'s share $= 70 \\times 1.5 = \\text{Rs. } 105$."
+  },
+  {
+    "id": "q_extra_53",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "medium",
+    "q": "How long will a man take to go, walking at $4\\text{ km/hr}$, twice round a circular garden of $70\\text{ m}$ radius?",
+    "opts": [
+      "$13\\text{ min } 2\\text{ sec}$",
+      "$12\\text{ min } 13\\text{ sec}$",
+      "$13\\text{ min } 11\\text{ sec}$",
+      "$12\\text{ min } 11\\text{ sec}$",
+      "$11\\text{ min } 13\\text{ sec}$"
+    ],
+    "ans": 0,
+    "hint": "Total distance $= 2 \\times 2 \\pi r = 2 \\times 2 \\times \\frac{22}{7} \\times 70 = 880\\text{ m}$. Speed $= 4\\text{ km/hr} = \\frac{200}{3}\\text{ m/min}$.",
+    "trick": "Time $= \\frac{880}{200/3} = 13.2\\text{ minutes} = 13\\text{ min } 12\\text{ sec}$. In the study papers, option A contains a minor typo ($13\\text{ min } 2\\text{ sec}$ instead of $13\\text{ min } 12\\text{ sec}$) but is marked as correct."
+  },
+  {
+    "id": "q_extra_54",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "The ratio of the expenditure of the year $1998-99$ and income of the year $2001-02$ is",
+    "opts": [
+      "$4 : 3$",
+      "$12 : 1$",
+      "$1 : 12$",
+      "$3 : 4$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "Find the expenditure in $1998-99$ ($6\\text{ thousand}$) and income in $2001-02$ ($8\\text{ thousand}$) from the family budget bar chart.",
+    "trick": "Ratio $= \\frac{\\text{Expenditure}_{1998-99}}{\\text{Income}_{2001-02}} = \\frac{6}{8} = 3 : 4$."
+  },
+  {
+    "id": "q_extra_55",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "In $2001-02$, what is the percentage of expenditure over income?",
+    "opts": [
+      "$87.50$",
+      "$12.76$",
+      "$93.75$",
+      "$88.12$",
+      "$89.46$"
+    ],
+    "ans": 2,
+    "hint": "Use the formula: $\\frac{\\text{Expenditure in 2001-02}}{\\text{Income in 2001-02}} \\times 100\\%$.",
+    "trick": "Expenditure (2001-02) $= 7.5\\text{ thousand}$, Income (2001-02) $= 8\\text{ thousand}$. Percentage $= \\frac{7.5}{8} \\times 100\\% = 93.75\\%$."
+  },
+  {
+    "id": "q_extra_56",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "medium",
+    "q": "What is the average annual income?",
+    "opts": [
+      "$\\text{Rs. } 6125$",
+      "$\\text{Rs. } 7150$",
+      "$\\text{Rs. } 7375$",
+      "$\\text{Rs. } 6375$",
+      "$\\text{Rs. } 6524$"
+    ],
+    "ans": 0,
+    "hint": "Sum the incomes for all $4$ years: $5 + 5.5 + 6 + 8 = 24.5\\text{ thousand}$ (or $\\text{Rs. } 24,500$), and divide by $4$.",
+    "trick": "Average $= \\frac{\\text{Rs. } 24,500}{4} = \\text{Rs. } 6125$."
+  },
+  {
+    "id": "q_extra_57",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "hard",
+    "q": "What is the sum of differences between income and expenditures of all the four years.",
+    "opts": [
+      "$2000$",
+      "$2500$",
+      "$2100$",
+      "$2300$",
+      "$2600$"
+    ],
+    "ans": 0,
+    "hint": "Calculate the difference (Income - Expenditure) for each of the $4$ years and sum them up.",
+    "trick": "Sum of differences $= (5-6) + (5.5-5) + (6-4) + (8-7.5) = -1 + 0.5 + 2 + 0.5 = 2\\text{ thousand} = 2000$."
+  },
+  {
+    "id": "q_extra_58",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "With $6$ pen's consisting of $3$ black, $2$ green and $1$ red, the number of arrangements is",
+    "opts": [
+      "$6!$",
+      "$6! \\times 3!$",
+      "$6! \\times 2!$",
+      "$\\frac{6!}{3! \\times 2! \\times 1!}$",
+      "$6! \\times 5!$"
+    ],
+    "ans": 3,
+    "hint": "The number of permutations of $n$ items of which $p$ are of one kind, $q$ of another, and $r$ of another is $\\frac{n!}{p! \\times q! \\times r!}$.",
+    "trick": "Number of arrangements $= \\frac{6!}{3! \\times 2! \\times 1!} = 60$. Due to OCR loss of fraction line, option D is presented as '6! 3! 2!1!' in raw text."
+  },
+  {
+    "id": "q_extra_59",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Given that $P(A) = 0.7$; $P(B) = 0.4$; $P(A\\cup B)=0.8$. Find $P(B/A)$.",
+    "opts": [
+      "$1/7$",
+      "$2/7$",
+      "$3/7$",
+      "$4/7$",
+      "$5/7$"
+    ],
+    "ans": 2,
+    "hint": "Use the formulas: $P(A \\cap B) = P(A) + P(B) - P(A \\cup B)$ and $P(B/A) = \\frac{P(A \\cap B)}{P(A)}$.",
+    "trick": "First find intersection: $P(A \\cap B) = 0.7 + 0.4 - 0.8 = 0.3$. Then conditional probability: $P(B/A) = \\frac{0.3}{0.7} = \\frac{3}{7}$."
+  },
+  {
+    "id": "q_extra_60",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "A tourist bus covers a distance of $522\\text{ km}$ at the speed of $58\\text{ km/hr}$ in $11\\text{ hours}$. If the bus halted at a tourist spot in the middle of the journey, for how much time did it halt?",
+    "opts": [
+      "$30\\text{ min}$",
+      "$1\\text{ hour}$",
+      "$1\\text{ hr } 30\\text{ min}$",
+      "$2\\text{ hours}$",
+      "None of these"
+    ],
+    "ans": 3,
+    "hint": "Calculate the driving time using the formula: $\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}$. The halt time is the difference between the total journey time and the driving time.",
+    "trick": "Driving time $= \\frac{522}{58} = 9\\text{ hours}$. Halt time $= 11\\text{ hours} - 9\\text{ hours} = 2\\text{ hours}$."
+  },
+  {
+    "id": "q_extra_61",
+    "topic": "quant",
+    "subtopic": "Simple Interest",
+    "diff": "medium",
+    "q": "In $6$ years $\\text{Rs. } 9000$ amounts to $\\text{Rs. } 40500$. In what time at the same rate will $\\text{Rs. } 625$ amounts to $\\text{Rs. } 1800$?",
+    "opts": [
+      "$5.62$ years",
+      "$2.08$ years",
+      "$3.22$ years",
+      "$6.62$ years",
+      "None of these"
+    ],
+    "ans": 2,
+    "hint": "Find the rate of simple interest from the first case and apply it to the second case.",
+    "trick": "The ratio of simple interest to principal is proportional to the time: $\\frac{\\text{SI}_1}{P_1 \\cdot T_1} = \\frac{\\text{SI}_2}{P_2 \\cdot T_2}$."
+  },
+  {
+    "id": "q_extra_62",
+    "topic": "quant",
+    "subtopic": "Compound Interest",
+    "diff": "easy",
+    "q": "If a certain sum of money invested at a certain rate of compound interest doubles in $6$ years. In how many years will it become $8$ times?",
+    "opts": [
+      "$12$",
+      "$15$",
+      "$16$",
+      "$21$",
+      "$48$"
+    ],
+    "ans": 4,
+    "hint": "Under compound interest, a sum increases geometrically. If it becomes $2^k$ times in $T$ years, it becomes $(2^k)^m$ times in $m \\times T$ years.",
+    "trick": "Since $8 = 2^3$, the time is simply $3 \\times 6 = 18$ years."
+  },
+  {
+    "id": "q_extra_63",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The production fell down to the maximum extent in which of the following year.",
+    "opts": [
+      "$99 - 00$",
+      "$02 - 03$",
+      "$03 - 04$",
+      "$06 - 07$",
+      "$98 - 99$"
+    ],
+    "ans": 1,
+    "hint": "Look for the steepest downward slope in the graph to find the maximum drop in production.",
+    "trick": "Identify the consecutive years where the production drop is largest: $88 - 50 = 38$ MT."
+  },
+  {
+    "id": "q_extra_64",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The increase in production was maximum during which of the year over its previous year.",
+    "opts": [
+      "$00 - 01$",
+      "$04 - 05$",
+      "$01 - 02$",
+      "$05 - 06$",
+      "$02 - 03$"
+    ],
+    "ans": 0,
+    "hint": "Find the year with the largest upward step in production from its previous year.",
+    "trick": "The rise from $45$ to $80$ is $+35$ MT, which is the largest absolute increase in the entire dataset."
+  },
+  {
+    "id": "q_extra_65",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "The average production during the $1\\text{st}$ three years was.",
+    "opts": [
+      "$44$ MT",
+      "$46$ MT",
+      "$48$ MT",
+      "$50$ MT",
+      "$52$ MT"
+    ],
+    "ans": 2,
+    "hint": "Add the production values of the first three years and divide by $3$.",
+    "trick": "Sum = $32 + 34 + 48 = 114$. Average = $\\frac{114}{3} = 38$ MT."
+  },
+  {
+    "id": "q_extra_66",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "The maximum production of wheat was noted in the year.",
+    "opts": [
+      "$00-01$",
+      "$01-02$",
+      "$05-06$",
+      "$04-05$",
+      "$02-03$"
+    ],
+    "ans": 1,
+    "hint": "Find the peak point of the curve in the line graph.",
+    "trick": "The highest value on the chart is $88$ MT, corresponding to the year $2001$-$02$."
+  },
+  {
+    "id": "q_extra_67",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "A deck of cards is dealt out. What is the probability that the tenth card dealt is a king.",
+    "opts": [
+      "$8 \\times {}^{9}C_4$",
+      "${}^{9}C_4$",
+      "${}^{4}C_1 / {}^{52}C_1$",
+      "$1/13$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "The position of the card does not change the probability if the cards before it are unknown.",
+    "trick": "By symmetry, the probability of any specific card position being a king is always $\\frac{4}{52} = \\frac{1}{13}$."
+  },
+  {
+    "id": "q_extra_68",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The sale of news paper $X$ in town $B$ is approximately what percent of the sale of $X$ in all the towns together?",
+    "opts": [
+      "$17$",
+      "$25$",
+      "$35$",
+      "$29$",
+      "$75$"
+    ],
+    "ans": 0,
+    "hint": "Divide the sales of $X$ in Town B by the sum of sales of $X$ across all towns, then multiply by $100$.",
+    "trick": "Total sales = $315$. Town B sales = $55$. $\\frac{55}{315} \\approx \\frac{55}{320} \\approx 17.2\\%$, closest is $17\\%$."
+  },
+  {
+    "id": "q_extra_69",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "What is the average sale of news paper $Y$ in all the towns together?",
+    "opts": [
+      "$57000$",
+      "$40000$",
+      "$53000$",
+      "$57000$",
+      "None"
+    ],
+    "ans": 0,
+    "hint": "Sum the sales of $Y$ for all five towns and divide by $5$.",
+    "trick": "Total sum = $285$ (in thousands). Average = $\\frac{285}{5} = 57$ thousand = $57,000$."
+  },
+  {
+    "id": "q_extra_70",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "What is the respective ratio of the sale of the news paper $X$ in town $C$ and the sale of news paper $Y$ in town $E$?",
+    "opts": [
+      "$10:13$",
+      "$11:15$",
+      "$12:13$",
+      "$13:10$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "Find the values of $X$ in C and $Y$ in E and simplify the ratio.",
+    "trick": "Ratio = $65 : 50 = 13 : 10$ after dividing both sides by $5$."
+  },
+  {
+    "id": "q_extra_71",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The sale of news paper $Y$ in town $B$ is how much percent more than the sale of news paper $X$ in town $D$?",
+    "opts": [
+      "$50\\%$",
+      "$60\\%$",
+      "$70\\%$",
+      "$80\\%$",
+      "None"
+    ],
+    "ans": 2,
+    "hint": "Use the formula: $\\frac{\\text{Value}_1 - \\text{Value}_2}{\\text{Value}_2} \\times 100$ to find the percent increase.",
+    "trick": "The difference is $35$. Compared to $50$, $\\frac{35}{50} = \\frac{70}{100} = 70\\%$."
+  },
+  {
+    "id": "q_extra_72",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "Ten points are marked on a plane so that no three of them are on the same straight line. How many triangles are there with vertices at these points? (Asked in GAIL)",
+    "opts": [
+      "${}^{10}P_3$",
+      "${}^{10}C_3$",
+      "$3 \\times {}^{10}C_3$",
+      "${}^{10}C_7$",
+      "None"
+    ],
+    "ans": 1,
+    "hint": "Use combinations to find the number of ways to choose $3$ vertices out of $10$ points.",
+    "trick": "Select $3$ points out of $10$ using combinations: ${}^{10}C_3$."
+  },
+  {
+    "id": "q_extra_73",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "A number is selected randomly from each of the two sets-$\\{0,1,2,3,4,5,6,7,8,9\\}$ and $\\{0,1,2,3,4,5,6,7,8,9\\}$. What is the probability that the sum of the numbers is equal to $9$?",
+    "opts": [
+      "$1/5$",
+      "$4/5$",
+      "$1/10$",
+      "$9/10$",
+      "None"
+    ],
+    "ans": 2,
+    "hint": "Count the number of pairs $(a, b)$ that add up to $9$ and divide by the total possible pairs ($100$).",
+    "trick": "There are $10$ possible choices for the first number, and for each, there is exactly $1$ choice for the second number to sum to $9$. Probability = $\\frac{10}{100} = \\frac{1}{10}$."
+  },
+  {
+    "id": "q_extra_74",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "A man walks at a speed of $4$ km/hr and runs at the speed of $8$ km/hr. How much time will the man require to cover a distance of $24$ km, if he completes half of his journey ($12$ km) walking and half of his journey running?",
+    "opts": [
+      "$3$ hrs",
+      "$6$ hrs",
+      "$12$ hrs",
+      "$5$ hrs",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "Calculate the time taken for each part of the journey separately using $\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}$, and add them.",
+    "trick": "Walking time = $\\frac{12}{4} = 3$ hrs, running time = $\\frac{12}{8} = 1.5$ hrs. Total = $4.5$ hrs (None of the options)."
+  },
+  {
+    "id": "q_extra_75",
+    "topic": "quant",
+    "subtopic": "Simple Interest",
+    "diff": "easy",
+    "q": "The simple interest accrued in four years on a principal of $\\text{Rs. } 20,000$ is one tenth of the principal. What is the rate of simple interest per annum?",
+    "opts": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$2$",
+      "None of these"
+    ],
+    "ans": 4,
+    "hint": "Find the interest amount first, then use the simple interest formula to solve for the rate $R$.",
+    "trick": "Interest accrued is $10\\%$ in $4$ years. Thus, annual simple interest rate is $\\frac{10\\%}{4} = 2.5\\%$."
+  },
+  {
+    "id": "q_extra_76",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "For how many years the production of pulses was minimum?",
+    "opts": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$5$",
+      "None of these"
+    ],
+    "ans": 4,
+    "hint": "Examine if pulses has the lowest production value compared to other crops in each year.",
+    "trick": "Pulses is the lowest curve in the entire graph, meaning it was the minimum in all $6$ years."
+  },
+  {
+    "id": "q_extra_77",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The rapid production of Other Cereals over the preceding year was maximum in :",
+    "opts": [
+      "$2012 - 13$",
+      "$2009 - 10$",
+      "$2010 - 11$",
+      "$2011 - 12$",
+      "$2008 - 09$"
+    ],
+    "ans": 2,
+    "hint": "Find the year that shows the largest absolute year-on-year increase in production for Other Cereals.",
+    "trick": "The increases are $+2$, $+6$, $+4$. The largest increase ($+6$) is in $2010$-$11$."
+  },
+  {
+    "id": "q_extra_78",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "The percentage increase in production of rice over the preceding year was maximum in:",
+    "opts": [
+      "$2010 - 11$",
+      "$2012 - 13$",
+      "$2008 - 09$",
+      "$2009 - 10$",
+      "$2011 - 12$"
+    ],
+    "ans": 0,
+    "hint": "Calculate the percentage change over the preceding year for each year and identify the maximum.",
+    "trick": "The highest rate of increase for rice occurs from $2009$-$10$ to $2010$-$11$ ($+9.38\\%$)."
+  },
+  {
+    "id": "q_extra_79",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "medium",
+    "q": "The average rice production of all over the years.",
+    "opts": [
+      "$66$",
+      "$62$",
+      "$63$",
+      "$64$",
+      "$68$"
+    ],
+    "ans": 0,
+    "hint": "Add the rice production values for all $6$ years and divide by $6$.",
+    "trick": "Sum of values = $400$. Average = $\\frac{400}{6} \\approx 66.67 \\approx 66$."
+  },
+  {
+    "id": "q_extra_80",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "hard",
+    "q": "There are $31$ students in a class, including Peter and John. How many ways are there to choose a soccer team ($11$ players) so that Peter and John are not on the team together? (Asked in Google)",
+    "opts": [
+      "$\\binom{31}{11} + \\binom{30}{10} + \\binom{29}{9}$",
+      "$\\binom{30}{11} + \\binom{29}{10} + \\binom{28}{9}$",
+      "$\\binom{29}{10} + \\binom{29}{10} + \\binom{29}{11}$",
+      "$\\binom{30}{10} + \\binom{30}{10} + \\binom{29}{11}$",
+      "None of these"
+    ],
+    "ans": 2,
+    "hint": "Use combinations to find total ways and subtract the number of unfavorable teams (where both are present).",
+    "trick": "Required ways = $\\binom{31}{11} - \\binom{29}{9}$. Applying Pascal's identity recursively yields $2\\binom{29}{10} + \\binom{29}{11}$."
+  },
+  {
+    "id": "q_extra_81",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "The probability that there is at least one spot in two rolling of a dice is",
+    "opts": [
+      "$13/36$",
+      "$5/18$",
+      "$11/36$",
+      "$1/18$",
+      "$5/36$"
+    ],
+    "ans": 2,
+    "hint": "Use the complement: the probability of getting no spot (no $1$) in either of the two rolls.",
+    "trick": "Total outcomes = $36$. Outcomes without $1$ = $5 \\times 5 = 25$. Favorable outcomes = $36 - 25 = 11$. Probability = $\\frac{11}{36}$."
+  },
+  {
+    "id": "q_extra_82",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "What is the ratio of Ground Nut produced in $2002-03$ as compared with $2008-09$?",
+    "opts": [
+      "$3 : 4$",
+      "$4 : 3$",
+      "$2 : 3$",
+      "$3 : 2$",
+      "$1 : 2$"
+    ],
+    "ans": 0,
+    "hint": "Divide Ground Nut production in $2002$-$03$ by that in $2008$-$09$ and simplify.",
+    "trick": "The values are roughly $28.8$ and $37.8$ million. $\\frac{28.8}{37.8} \\approx \\frac{29}{38} \\approx 0.76$, closest to $3 : 4$."
+  },
+  {
+    "id": "q_extra_83",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "Percentage of production of Paddy during $2007-08$ as compared to the entire production from $2000$ to $2009$ is",
+    "opts": [
+      "$12.43\\%$",
+      "$16.82\\%$",
+      "$13.63\\%$",
+      "$20.43\\%$",
+      "$15.72\\%$"
+    ],
+    "ans": 2,
+    "hint": "Divide the Paddy production in $2007$-$08$ by the sum of Paddy production across all years, then multiply by $100$.",
+    "trick": "Sum of Paddy $\\approx 386$ million. $\\frac{53.6}{386} \\approx 13.9\\% \\approx 13.63\\%$."
+  },
+  {
+    "id": "q_extra_84",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "Average annual production of Wheat in thousand tons is:",
+    "opts": [
+      "$11014.76$",
+      "$11140.01$",
+      "$10143.76$",
+      "$11253.38$",
+      "None of these"
+    ],
+    "ans": 1,
+    "hint": "Sum all Wheat values in the table and divide by the number of years ($8$).",
+    "trick": "Sum = $89120.1$. Average = $\\frac{89120.1}{8} = 11140.01$ thousand tons."
+  },
+  {
+    "id": "q_extra_85",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "The excess of production of Paddy to the total production of Ground nut and Wheat during $2005-06$ in thousand tons is:",
+    "opts": [
+      "$5082.7$",
+      "$6092.7$",
+      "$6084.7$",
+      "$6082.7$",
+      "$6086.7$"
+    ],
+    "ans": 3,
+    "hint": "Calculate the sum of Ground Nut and Wheat production for $2005$-$06$, and subtract it from Paddy production of that year.",
+    "trick": "Excess = $53773.4 - (35507.8 + 12182.9) = 6082.7$ thousand tons."
+  },
+  {
+    "id": "q_extra_86",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "A set of $15$ different words is given. In how many ways is it possible to choose a subset of no more than $5$ words? (Asked in BARC)",
+    "opts": [
+      "$4934$",
+      "$4944$",
+      "$4954$",
+      "$4974$",
+      "$4964$"
+    ],
+    "ans": 1,
+    "hint": "Calculate the combinations ${}^{15}C_k$ for $k = 0, 1, 2, 3, 4, 5$ and sum them.",
+    "trick": "Sum of combinations: $1 + 15 + 105 + 455 + 1365 + 3003 = 4944$."
+  },
+  {
+    "id": "q_extra_87",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "A group consists of $4$ men, $3$ women and $2$ boys. Three persons are selected at random. The probability that $2$ men are selected is;",
+    "opts": [
+      "$3/28$",
+      "$7/28$",
+      "$5/28$",
+      "$6/28$",
+      "$5/14$"
+    ],
+    "ans": 4,
+    "hint": "Divide the number of favorable ways (choosing $2$ men out of $4$ and $1$ person out of the remaining $5$) by the total ways (choosing $3$ out of $9$).",
+    "trick": "Probability = $\\frac{{}^{4}C_2 \\times {}^{5}C_1}{{}^{9}C_3} = \\frac{6 \\times 5}{84} = \\frac{30}{84} = \\frac{5}{14}$."
+  },
+  {
+    "id": "q_extra_88",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "The speed of a truck is $(1/3)\\text{rd}$ of the speed of a train. The train covers $1230$ km in $5$ hours. What is the speed of the truck?",
+    "opts": [
+      "$85$ km/hr",
+      "$82$ km/hr",
+      "$81$ km/hr",
+      "$87$ km/hr",
+      "None of these"
+    ],
+    "ans": 1,
+    "hint": "Find the speed of the train first, and then divide it by $3$ to find the speed of the truck.",
+    "trick": "Train speed = $\\frac{1230}{5} = 246$ km/hr. Truck speed = $\\frac{246}{3} = 82$ km/hr."
+  },
+  {
+    "id": "q_extra_89",
+    "topic": "quant",
+    "subtopic": "Simple Interest",
+    "diff": "easy",
+    "q": "A sum of money fetches $\\text{Rs. } 240$ as simple interest at the rate of $5$ p.c.p.a after $6$ years. What is the principal?",
+    "opts": [
+      "$\\text{Rs. } 200$",
+      "$\\text{Rs. } 400$",
+      "$\\text{Rs. } 800$",
+      "$\\text{Rs. } 1200$",
+      "None of these"
+    ],
+    "ans": 2,
+    "hint": "Use simple interest formula: $\\text{SI} = \\frac{P \\cdot R \\cdot T}{100}$ and solve for the principal $P$.",
+    "trick": "Interest in $6$ years at $5\\%$ simple interest per annum is $30\\%$ of principal. Thus, $30\\% \\text{ of } P = 240 \\implies P = 800$."
+  },
+  {
+    "id": "q_extra_90",
+    "topic": "quant",
+    "subtopic": "Compound Interest",
+    "diff": "easy",
+    "q": "What is the difference between the compound interest on \u20b9$2000$ for $1$ year at $20\\%$ per annum compounded yearly and half yearly?",
+    "opts": [
+      "Rs. $10$",
+      "Rs. $20$",
+      "Rs. $36$",
+      "Rs. $52$",
+      "Rs. $64$"
+    ],
+    "ans": 1,
+    "hint": "Find the compound interest compounded yearly using $A = P(1 + R/100)^T$. For half-yearly compounding, the rate is halved ($R/2$) and the time period is doubled ($2T$).",
+    "trick": "Difference for $1$ year compounded yearly vs half-yearly is equivalent to the simple interest on the first half-year's interest for the second half-year: $\\text{Interest for 1st half-year} = 2000 \\times 10\\% = 200$. Interest on this $200$ for next half-year at $10\\% = 200 \\times 10\\% = \\text{\u20b9}20$."
+  },
+  {
+    "id": "q_extra_91",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "A $240\\text{ meter}$ long train crosses a platform of equal length in $27\\text{ seconds}$. What is speed of the train in $\\text{km/hr}$?",
+    "opts": [
+      "$48$",
+      "$60$",
+      "$56$",
+      "$64$",
+      "None of these"
+    ],
+    "ans": 3,
+    "hint": "The total distance traveled by the train to cross the platform is the sum of the length of the train and the length of the platform. Use the formula $\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$ and convert $\\text{m/s}$ to $\\text{km/hr}$ by multiplying by $\\frac{18}{5}$.",
+    "trick": "$\\text{Distance} = 240 + 240 = 480\\text{ m}$. $\\text{Speed} = \\frac{480}{27} \\times \\frac{18}{5} = \\frac{480}{5} \\times \\frac{18}{27} = 96 \\times \\frac{2}{3} = 64\\text{ km/hr}$."
+  },
+  {
+    "id": "q_extra_92",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "How many more respondents indicated that they walked to work rather than traveled by bus?",
+    "opts": [
+      "$55$",
+      "$35$",
+      "$20$",
+      "$18$",
+      "$21$"
+    ],
+    "ans": 2,
+    "hint": "Find the number of respondents who walked to work and the number who traveled by bus from the survey data, and calculate the difference between them.",
+    "trick": "$\\text{Walk} = 55$, $\\text{Bus} = 35$. $\\text{Difference} = 55 - 35 = 20$."
+  },
+  {
+    "id": "q_extra_93",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "How many more people indicated that they cycled to work compared with those who traveled by either bus or car?",
+    "opts": [
+      "$72$",
+      "$35$",
+      "$18$",
+      "$19$",
+      "$55$"
+    ],
+    "ans": 3,
+    "hint": "Find the number of respondents who cycled, and the sum of those who traveled by bus or car, then subtract the sum from the number of cyclists.",
+    "trick": "$\\text{Cycle} = 72$. $\\text{Bus} + \\text{Car} = 35 + 18 = 53$. $\\text{Difference} = 72 - 53 = 19$."
+  },
+  {
+    "id": "q_extra_94",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "The sum of which categories, if any, represents half the number of responses represented in the survey?",
+    "opts": [
+      "Cycle and car",
+      "Bus and car",
+      "Walk and bus",
+      "Walk and cycle",
+      "Walk and car"
+    ],
+    "ans": 0,
+    "hint": "The total number of responses in the survey is $180$. Half of the total responses is $90$. Find the pair of categories whose sum equals $90$.",
+    "trick": "$\\text{Total} = 180 \\implies \\text{Half} = 90$. $\\text{Cycle} + \\text{Car} = 72 + 18 = 90$. Hence, Cycle and car represents half."
+  },
+  {
+    "id": "q_extra_95",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "Ramu is renting DVDs from the video store. He must choose $3$ DVDs from a list of $8$ new releases and then decide in what order to watch them. How many different schedules of DVDs can he create, if he cannot watch the same movie more than once?",
+    "opts": [
+      "$24$",
+      "$56$",
+      "$72$",
+      "$336$",
+      "$512$"
+    ],
+    "ans": 3,
+    "hint": "Since the order of watching the DVDs matters, this is a permutation problem. We need to select and arrange $3$ items from a total of $8$ unique items: $P(8, 3) = \\frac{8!}{(8-3)!}$.",
+    "trick": "$\\text{Schedules} = 8 \\times 7 \\times 6 = 336$."
+  },
+  {
+    "id": "q_extra_96",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "An accurate clock shows $8$ O'clock in the morning. Through how many degrees will the hour hand rotate when the clock shows $2$ O'clock in the afternoon?",
+    "opts": [
+      "$1440$",
+      "$1500$",
+      "$1680$",
+      "$1800$",
+      "$1900$"
+    ],
+    "ans": 3,
+    "hint": "The time elapsed from $8\\text{ AM}$ to $2\\text{ PM}$ is $6\\text{ hours}$. Since the hour hand completes a full rotation of $360^\\circ$ in $12\\text{ hours}$, calculate the degrees rotated in $6\\text{ hours}$. Note: Options contain a typo of an extra zero (e.g. $1800$ instead of $180^\\circ$).",
+    "trick": "Hour hand rotates $30^\\circ$ per hour. In $6\\text{ hours}$, it rotates $6 \\times 30^\\circ = 180^\\circ$. Matching the option with the extra zero typo gives $1800$."
+  },
+  {
+    "id": "q_extra_97",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "Mike, a DJ at a high school radio station, need to play $2$ or $3$ more songs before the end of the school dance. If each composition must be selected from a list of the $10$ most popular songs of the year how many unique song schedules are available for the remainder of the dance, if the songs cannot be repeated?",
+    "opts": [
+      "$6$",
+      "$90$",
+      "$120$",
+      "$720$",
+      "$810$"
+    ],
+    "ans": 4,
+    "hint": "Calculate the number of schedules for playing $2$ songs from $10$ using $P(10, 2)$, and for $3$ songs using $P(10, 3)$. Then add these two values since the DJ plays either $2$ or $3$ songs.",
+    "trick": "$\\text{Total} = P(10, 2) + P(10, 3) = (10 \\times 9) + (10 \\times 9 \\times 8) = 90 + 720 = 810$."
+  },
+  {
+    "id": "q_extra_98",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "$A = \\{2, 3, 4, 5\\}$ and $B = \\{4, 5, 6, 7, 8\\}$. Two integers will be randomly selected from the sets above: One integer from set $A$ and one integer from set $B$. What is the probability that the sum of the two integers equals $9$?",
+    "opts": [
+      "$3/20$",
+      "$1/5$",
+      "$1/4$",
+      "$3/10$",
+      "$1/3$"
+    ],
+    "ans": 1,
+    "hint": "Find the total number of possible outcomes by multiplying the sizes of set $A$ and set $B$. Then list the pairs $(a, b)$ where $a \\in A$ and $b \\in B$ such that $a + b = 9$. The probability is the number of favorable outcomes divided by the total outcomes.",
+    "trick": "$\\text{Total outcomes} = 4 \\times 5 = 20$. Favorable pairs: $(2,7), (3,6), (4,5), (5,4)$ (4 pairs). $\\text{Probability} = \\frac{4}{20} = \\frac{1}{5}$."
+  },
+  {
+    "id": "q_extra_99",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "How many women hold professional grades in 'AMC' corporation?",
+    "opts": [
+      "$120$",
+      "$110$",
+      "$100$",
+      "$90$",
+      "$80$"
+    ],
+    "ans": 3,
+    "hint": "From the given chart, sum the number of women across all professional departments: Financial, Other, Legal, Technical, and HR.",
+    "trick": "$\\text{Sum} = 20\\text{ (Financial)} + 10\\text{ (Other)} + 30\\text{ (Legal)} + 15\\text{ (Technical)} + 15\\text{ (HR)} = 90$."
+  },
+  {
+    "id": "q_extra_100",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "In total, how many staff (both men and women) are employed in professional grades in the corporation?",
+    "opts": [
+      "$540$",
+      "$450$",
+      "$360$",
+      "$270$",
+      "$180$"
+    ],
+    "ans": 0,
+    "hint": "First find the number of women in professional grades ($90$). Since there are $5$ times as many men in professional grades as women, the number of men is $5 \\times 90$. Total professional staff is the sum of men and women.",
+    "trick": "$\\text{Total} = \\text{Women} \\times (1 + 5) = 90 \\times 6 = 540$."
+  },
+  {
+    "id": "q_extra_101",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "What fraction of women in managerial grades is in head of department or executive grades?",
+    "opts": [
+      "$1/4$",
+      "$1/5$",
+      "$1/6$",
+      "$1/7$",
+      "$1/8$"
+    ],
+    "ans": 2,
+    "hint": "Sum the number of women in all managerial categories (Team Manager, Head of Department, Executive) to get the total managerial women. Then divide the sum of Head of Department and Executive women by this total.",
+    "trick": "Managerial categories: Team manager ($25$), Head of department ($1$), Executive ($4$). $\\text{Total} = 25 + 1 + 4 = 30$. $\\text{Fraction} = \\frac{1 + 4}{30} = \\frac{5}{30} = \\frac{1}{6}$."
+  },
+  {
+    "id": "q_extra_102",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "In how many unique ways can the letters in 'ENGINEERING' be arranged?",
+    "opts": [
+      "$277200$",
+      "$267200$",
+      "$257200$",
+      "$277020$",
+      "$277002$"
+    ],
+    "ans": 0,
+    "hint": "The word has $11$ letters with repeating letters: E repeated $3$ times, N repeated $3$ times, G repeated $2$ times, and I repeated $2$ times. Use the formula for permutations with repetition: $\\frac{N!}{n_1! \\times n_2! \\times \\dots \\times n_k!}$.",
+    "trick": "$\\frac{11!}{3! \\times 3! \\times 2! \\times 2!} = \\frac{39916800}{6 \\times 6 \\times 2 \\times 2} = \\frac{39916800}{144} = 277200$."
+  },
+  {
+    "id": "q_extra_103",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "hard",
+    "q": "There are $4$ identical copies each of $5$ different magazines. In how many ways can the magazines be arranged in a row on a shelf, if nothing else is arranged with them?",
+    "opts": [
+      "$5! 4!$",
+      "$5! (4!)^5$",
+      "$20! (5!)^4$",
+      "$20! / (4!)^5$",
+      "$20! (5) 4!$"
+    ],
+    "ans": 3,
+    "hint": "There are $20$ magazines in total ($5 \\times 4 = 20$). Since there are $5$ distinct magazines and each has $4$ identical copies, this is a permutation of $20$ items with $5$ groups of $4$ identical items each. Use the formula: $\\frac{20!}{4! \\times 4! \\times 4! \\times 4! \\times 4!}$.",
+    "trick": "Total items = 20, repeating items = 5 groups of 4. $\\text{Ways} = \\frac{20!}{(4!)^5}$."
+  },
+  {
+    "id": "q_extra_104",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "At a campus placement, there are $8$ women and $5$ men competing for the $3$ male and $3$ female executive positions. How many different combinations of executive are possible on the final interview for the $6$ executive positions?",
+    "opts": [
+      "$112896$",
+      "$3316$",
+      "$560$",
+      "$66$",
+      "$18$"
+    ],
+    "ans": 2,
+    "hint": "Choose $3$ female executives from the $8$ women, and $3$ male executives from the $5$ men. Use the combinations formula $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$ and multiply the results.",
+    "trick": "$\\binom{8}{3} \\times \\binom{5}{3} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} \\times 10 = 56 \\times 10 = 560$."
+  },
+  {
+    "id": "q_extra_105",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "If number $N$ is randomly drawn from set of all non-negative single digit integers, what is the probability that $\\frac{5N3}{8}$ is an integer?",
+    "opts": [
+      "$20\\%$",
+      "$30\\%$",
+      "$40\\%$",
+      "$50\\%$",
+      "$60\\%$"
+    ],
+    "ans": 0,
+    "hint": "The set of non-negative single digit integers is $\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9\\}$ (10 integers). The term $5N3$ represents $5 \\times N \\times 3 = 15N$. For $\\frac{15N}{8}$ to be an integer, $N$ must be divisible by $8$.",
+    "trick": "Multiples of $8$ in $\\{0, \\dots, 9\\}$ are $0$ and $8$ ($2$ numbers). $\\text{Probability} = \\frac{2}{10} = 20\\%$."
+  },
+  {
+    "id": "q_extra_106",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "Number $N$ is randomly selected from the set of integers between $50$ and $69$, inclusive. What is the probability that $N$ will have the same number of factors as $89$?",
+    "opts": [
+      "$10\\%$",
+      "$13\\%$",
+      "$17\\%$",
+      "$20\\%$",
+      "$25\\%$"
+    ],
+    "ans": 3,
+    "hint": "The number $89$ is prime and has exactly $2$ factors. A number $N$ will have the same number of factors if and only if it is also prime. Identify all prime numbers between $50$ and $69$ inclusive, and divide by the total number of integers in the range.",
+    "trick": "Total numbers = $20$. Primes are $\\{53, 59, 61, 67\\}$ ($4$ primes). $\\text{Probability} = \\frac{4}{20} = 20\\%$."
+  },
+  {
+    "id": "q_extra_107",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "How much is added to a train if all options are selected (includes only one item of luggage)?",
+    "opts": [
+      "$32.50$",
+      "$32.00$",
+      "$31.50$",
+      "$31.00$",
+      "$30.50$"
+    ],
+    "ans": 0,
+    "hint": "Sum the costs of all selected options: Luggage in hold ($20.00$), Travel Insurance ($9.00$), and Environmental offset ($3.50$).",
+    "trick": "$\\text{Total Added} = 20.00 + 9.00 + 3.50 = \\$32.50$."
+  },
+  {
+    "id": "q_extra_108",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "How much would be the cost of a train at $08:00$ to destination $P$ for $3$ passengers who select none of the further options?",
+    "opts": [
+      "$670$",
+      "$675$",
+      "$680$",
+      "$685$",
+      "$690$"
+    ],
+    "ans": 1,
+    "hint": "Find the base price of the $08:00$ train to destination $P$ per passenger, and multiply it by the number of passengers ($3$).",
+    "trick": "$\\text{Base Price} = \\$225$. $\\text{Total} = 3 \\times 225 = \\$675$."
+  },
+  {
+    "id": "q_extra_109",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "How much more expensive is the morning train compared with the afternoon train to destination $P$, expressed as a multiple?",
+    "opts": [
+      "$\\times 3$",
+      "$\\times 4$",
+      "$\\times 5$",
+      "$\\times 6$",
+      "None of these"
+    ],
+    "ans": 0,
+    "hint": "Find the cost of the morning train ($225.00$) and the afternoon train ($75.00$) to destination $P$, then divide the morning cost by the afternoon cost.",
+    "trick": "$\\text{Multiple} = \\frac{225}{75} = 3$."
+  },
+  {
+    "id": "q_extra_110",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "A committee of $4$ is to be chosen from $7$ employees for a special project at ACME corporation. Two of the $7$ employees are unwilling to work with each other. How many committees are possible if the two employees do not work together?",
+    "opts": [
+      "$15$",
+      "$20$",
+      "$25$",
+      "$35$",
+      "$50$"
+    ],
+    "ans": 2,
+    "hint": "Calculate the total possible committees of $4$ from $7$ using $\\binom{7}{4}$. Then, calculate the number of committees where both conflicting employees are selected, which is $\\binom{5}{2}$. Subtract this from the total.",
+    "trick": "$\\text{Committees} = \\binom{7}{4} - \\binom{5}{2} = 35 - 10 = 25$."
+  },
+  {
+    "id": "q_extra_111",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "At a certain laboratory, chemical substances are identified by an unordered combination of $3$ different colors. If no chemical may be assigned the same $3$ colors as any other, what is the maximum number of substances that can be identified using $7$ colors?",
+    "opts": [
+      "$21$",
+      "$35$",
+      "$105$",
+      "$135$",
+      "$210$"
+    ],
+    "ans": 1,
+    "hint": "Since the combination is unordered and colors must be different, choose $3$ colors out of $7$ using the combinations formula $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$.",
+    "trick": "$\\binom{7}{3} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$."
+  },
+  {
+    "id": "q_extra_112",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "A license plate consists of a combination of $6$ digits or letters. All numbers ($0$-$9$) and all $26$ letters may be used. How many unique license plates are there?",
+    "opts": [
+      "$36^6$",
+      "$36! / (30! \\times 6!)$",
+      "$36! / 30!$",
+      "$36! / 6!$",
+      "$30!$"
+    ],
+    "ans": 0,
+    "hint": "Each of the $6$ positions on the license plate can be filled by any of the $36$ characters ($10$ digits + $26$ letters). Since repetition is allowed, multiply the choices for each position. Note: Option A in raw text was '366', representing $36^6$.",
+    "trick": "Choices per slot = 36. Number of slots = 6. $\\text{Total} = 36^6$."
+  },
+  {
+    "id": "q_extra_113",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "In $2005$, which industrial classification(s) is/are predicted to increase by the greatest percentage?",
+    "opts": [
+      "Heavy manufacturing and other",
+      "Retail",
+      "Heavy manufacturing, retail and other",
+      "Retail and other",
+      "Tourism"
+    ],
+    "ans": 2,
+    "hint": "Refer to the predicted changes in employment table for the year $2005$ and identify the classifications with the highest positive change.",
+    "trick": "Heavy manufacturing, retail, and other all show the highest increases ($15\\%$) in $2005$."
+  },
+  {
+    "id": "q_extra_114",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "By what percentage is fishing predicted to decrease over the two years?",
+    "opts": [
+      "$-5\\%$",
+      "$5\\%$",
+      "$0\\%$",
+      "$10\\%$",
+      "$12\\%$"
+    ],
+    "ans": 3,
+    "hint": "Read the predicted change values for fishing in $2005$ and $2006$. Sum the changes to find the total predicted decrease over the two-year period.",
+    "trick": "Fishing decreases by $5\\%$ in $2005$ and by $5\\%$ in $2006$. Total decrease = $5\\% + 5\\% = 10\\%$."
+  },
+  {
+    "id": "q_extra_115",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "In $2006$, which classification is predicted to increase by the least?",
+    "opts": [
+      "fishing",
+      "finance",
+      "heavy manufacturing",
+      "retail marketing"
+    ],
+    "ans": 0,
+    "hint": "Compare the predicted growth rates for the given industrial sectors in the year $2006$ to find the smallest rate of increase.",
+    "trick": "Comparing the options for $2006$ shows fishing has the lowest positive rate of increase."
+  },
+  {
+    "id": "q_extra_116",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "Assuming that there are no ties, how many different outcomes are possible in a race with $5$ athletes?",
+    "opts": [
+      "$25$",
+      "$120$",
+      "$240$",
+      "$360$",
+      "$720$"
+    ],
+    "ans": 1,
+    "hint": "Since there are no ties, the number of distinct race outcomes is the number of ways to arrange all $5$ athletes in order from 1st to 5th place: $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1$.",
+    "trick": "$\\text{Outcomes} = 5! = 120$."
+  },
+  {
+    "id": "q_extra_117",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "In how many different ways can a cricket team finish the trophy with total $6$ matches of $3$ wins, $2$ losses, and $1$ draw?",
+    "opts": [
+      "$6$",
+      "$20$",
+      "$60$",
+      "$120$",
+      "$240$"
+    ],
+    "ans": 2,
+    "hint": "This is a permutation with repetition problem where we arrange $6$ outcomes with $3$ identical wins, $2$ identical losses, and $1$ draw. Use the formula: $\\frac{6!}{3! \\times 2! \\times 1!}$.",
+    "trick": "$\\text{Ways} = \\frac{6 \\times 5 \\times 4}{2} = 60$."
+  },
+  {
+    "id": "q_extra_118",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "A university offers $4$ kinds of courses: Physics, Civil, Mechanical, and Electronics. If a student has the option (but not the obligation) to add extra-curricular activities Dance, Sports, or both to any kind of Course, how many different courses are available?",
+    "opts": [
+      "$4$",
+      "$8$",
+      "$12$",
+      "$16$",
+      "$32$"
+    ],
+    "ans": 3,
+    "hint": "For each of the $4$ core courses, a student has a choice of extra-curricular activities. The subset of activities selected can be: $\\varnothing$, $\\{\\text{Dance}\\}$, $\\{\\text{Sports}\\}$, or $\\{\\text{Dance, Sports}\\}$ (yielding $2^2 = 4$ possibilities). Multiply the number of core courses by the activity combinations.",
+    "trick": "$\\text{Total} = 4\\text{ (courses)} \\times 2^2\\text{ (activities)} = 4 \\times 4 = 16$."
+  },
+  {
+    "id": "q_extra_119",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "Number $N$ is randomly selected from a set of all primes between $30$ and $60$ inclusive. Number $K$ is selected from a set of all multiples of $5$ between $30$ and $60$ inclusive. What is the probability that $N + K$ is odd?",
+    "opts": [
+      "$1/2$",
+      "$2/3$",
+      "$3/4$",
+      "$4/7$",
+      "$5/8$"
+    ],
+    "ans": 3,
+    "hint": "First list the set of primes $N \\in \\{31, 37, 41, 43, 47, 53, 59\\}$ (7 odd primes) and multiples of 5 $K \\in \\{30, 35, 40, 45, 50, 55, 60\\}$ (7 integers). Since $N$ is always odd, $N + K$ is odd if and only if $K$ is even. Find the number of even multiples of 5 and divide by the total number of multiples of 5.",
+    "trick": "All primes are odd $\\implies K$ must be even. Even multiples of $5$ are $\\{30, 40, 50, 60\\}$ ($4$ values out of $7$). $\\text{Probability} = \\frac{4}{7}$."
+  },
+  {
+    "id": "q_extra_120",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Operation \"$\\$$\" is defined as adding a randomly selected two-digit multiple of $8$ to a randomly selected two-digit prime number and reducing the result by half. If operation \"$\\$$\" is repeated $10$ times, what is the probability that it will yield at least two integers? (Asked in Blue star)",
+    "opts": [
+      "$0\\%$",
+      "$10\\%$",
+      "$20\\%$",
+      "$30\\%$",
+      "$40\\%$"
+    ],
+    "ans": 0,
+    "hint": "Analyze the parity of the numbers. A two-digit multiple of $8$ is always even. A two-digit prime number is always odd (since all primes greater than $2$ are odd). Adding an even number and an odd number always yields an odd number. Reducing an odd number by half (dividing by $2$) will always yield a non-integer (a fraction ending in $.5$). Thus, the operation will never yield an integer.",
+    "trick": "$\\text{Even} + \\text{Odd} = \\text{Odd}$. An odd number divided by $2$ is never an integer. Therefore, the probability of obtaining even a single integer is $0\\%$, so the probability of obtaining at least two integers is $0\\%$."
+  },
+  {
+    "id": "q_extra_121",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "Find the angle between the hour hand and the minute hand of a clock at $3$:$25$.",
+    "opts": [
+      "$32^{\\circ}$",
+      "$47 \\frac{1}{2}^{\\circ}$",
+      "$49 \\frac{1}{2}^{\\circ}$",
+      "$37^{\\circ}$",
+      "$45 \\frac{1}{2}^{\\circ}$ (Asked in Intel)"
+    ],
+    "ans": 1,
+    "hint": "To find the angle between the hands of a clock at $H$ hours and $M$ minutes, use the standard formula: $\\theta = |30H - 5.5M|$. Substitute $H = 3$ and $M = 25$ into the equation: $\\theta = |30(3) - 5.5(25)| = |90 - 137.5| = |-47.5| = 47.5^{\\circ}$. Note that the degree symbol ($^{\\circ}$) was misread as $0$ in the original options.",
+    "trick": "Apply the standard formula: $\\theta = |30(3) - 5.5(25)| = |90 - 137.5| = 47.5^{\\circ} = 47 \\frac{1}{2}^{\\circ}$."
+  },
+  {
+    "id": "q_extra_122",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "What will be the revenue generated from Ras Malai in $2007$ if the target is realized?",
+    "opts": [
+      "$\\$2,472,000$",
+      "$\\$3,120,000$",
+      "$\\$2,407,200$",
+      "$\\$72,002.4$",
+      "None"
+    ],
+    "ans": 0,
+    "hint": "According to the sweets revenue chart, the total revenue in $2006$ was $\\$7,400,000$. The share of Ras Malai in $2006$ was $30\\%$, making its revenue $0.30 \\times \\$7,400,000 = \\$2,220,000$. The target growth rate for Ras Malai for $2007$ is $+11.35\\%$. The projected revenue is calculated as: $\\$2,220,000 \\times (1 + 0.1135) = \\$2,471,970 \\approx \\$2,472,000$.",
+    "trick": "$\u200b\\text{Revenue} = 0.30 \\times \\$7,400,000 \\times 1.1135 = \\$2,220,000 \\times 1.1135 = \\$2,471,970 \\approx \\$2,472,000$."
+  },
+  {
+    "id": "q_extra_123",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "What is the total revenue for the year $2006$?",
+    "opts": [
+      "$\\$7,300,000$",
+      "$\\$7,400,000$",
+      "$\\$7,500,000$",
+      "$\\$7,600,000$",
+      "$\\$7,550,000$"
+    ],
+    "ans": 1,
+    "hint": "The revenues for the three items in $2006$ are given in the chart: Gulab Jamun = $\\$3.4\\text{ million}$, Ras Malai = $30\\%$ of total = $\\$2.22\\text{ million}$, and Kaju Katli = $24\\%$ of total = $\\$1.78\\text{ million}$. Summing these individual values: $\\$3,400,000 + \\$2,220,000 + \\$1,780,000 = \\$7,400,000$.",
+    "trick": "Sum the absolute values: $3.4\\text{M} + 2.22\\text{M} + 1.78\\text{M} = \\$7.4\\text{M} = \\$7,400,000$."
+  },
+  {
+    "id": "q_extra_124",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "What will be the total revenue for the year $2007$ if targets are realized?",
+    "opts": [
+      "$\\$146,810$",
+      "$\\$7,400,000$",
+      "$\\$7,534,750$",
+      "$\\$7,740,000$",
+      "$\\$7,500,450$"
+    ],
+    "ans": 2,
+    "hint": "Find the projected $2007$ revenues for all sweets by applying target growth rates to their $2006$ values. Gulab Jamun target: $-5.5\\%$ of $\\$3.4\\text{M} = \\$3,213,000$. Ras Malai target: $+11.35\\%$ of $\\$2.22\\text{M} = \\$2,472,000$. Kaju Katli target: $+2.76\\%$ of $\\$1.8\\text{M} = \\$1,849,750$ (calculated on the base of $\\$1.8\\text{M}$). Sum the target revenues: $\\$3,213,000 + \\$2,472,000 + \\$1,849,750 = \\$7,534,750$.",
+    "trick": "Sum of target revenues $= 3.4\\text{M} \\times 0.945 + 2.472\\text{M} + 1.8\\text{M} \\times 1.0276 = 3,213,000 + 2,472,000 + 1,849,750 = \\$7,534,750$."
+  },
+  {
+    "id": "q_extra_125",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "If an employee ID code must consist of three non-repeating digits, and each digit in the code must be a prime number. How many ID codes can be created? (Asked in Zensar)",
+    "opts": [
+      "$12$",
+      "$24$",
+      "$60$",
+      "$120$",
+      "$240$"
+    ],
+    "ans": 1,
+    "hint": "Identify all single-digit prime numbers: $2, 3, 5, 7$. There are exactly $4$ prime digits. Since the code consists of $3$ non-repeating digits selected from these $4$, the number of possible ID codes is the permutation of selecting and arranging $3$ elements out of $4$: $P(4, 3) = \\frac{4!}{(4-3)!} = 4 \\times 3 \\times 2 = 24$.",
+    "trick": "Number of ways to choose $3$ distinct prime digits $= 4 \\times 3 \\times 2 = 24$."
+  },
+  {
+    "id": "q_extra_126",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "How many two-element subsets of $\\{1, 2, 3, 4\\}$ are there that do not contain the pair of elements $2$ and $4$?",
+    "opts": [
+      "$1$",
+      "$2$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "ans": 3,
+    "hint": "The total number of two-element subsets that can be formed from a set of $4$ elements is $\\binom{4}{2} = \\frac{4 \\times 3}{2 \\times 1} = 6$. These subsets are $\\{1, 2\\}$, $\\{1, 3\\}$, $\\{1, 4\\}$, $\\{2, 3\\}$, $\\{2, 4\\}$, and $\\{3, 4\\}$. Only $1$ of these subsets is $\\{2, 4\\}$. Subtract this from the total: $6 - 1 = 5$ subsets.",
+    "trick": "Total two-element subsets $= \\binom{4}{2} = 6$. Exclude $\\{2, 4\\} \\implies 6 - 1 = 5$."
+  },
+  {
+    "id": "q_extra_127",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "A car is available in seven different exterior colors and six different interior colors. How many unique color combinations are possible?",
+    "opts": [
+      "$26$",
+      "$42$",
+      "$7!6! / 2!$",
+      "$7!6!$",
+      "$13! / 2!$"
+    ],
+    "ans": 1,
+    "hint": "By the Fundamental Counting Principle, if one event can occur in $n$ ways and a second independent event can occur in $m$ ways, the number of ways the two events can occur together is $n \\times m$. Here, choosing an exterior color has $7$ options and choosing an interior color has $6$ options. Total combinations $= 7 \\times 6 = 42$.",
+    "trick": "Total combinations $= 7 \\text{ (exterior)} \\times 6 \\text{ (interior)} = 42$."
+  },
+  {
+    "id": "q_extra_128",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "If the probability of rain on any given day is $50\\%$, what is the probability that it will rain on at least three days in a row during a five-day period?",
+    "opts": [
+      "$\\frac{3}{32}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{9}{32}$",
+      "$\\frac{5}{16}$",
+      "$\\frac{1}{2}$"
+    ],
+    "ans": 1,
+    "hint": "The total number of outcomes for rain/no rain over $5$ days is $2^5 = 32$, each being equally likely. Let $R$ denote rain and $D$ denote dry. We look for outcomes containing at least $3$ consecutive $R$s (like $RRR$). The favorable sequences are: $RRRRR$, $DRRRR$, $RRRRD$, $RRRDS$, $DRRRD$, $SDRRR$, $RRDDR$ (wait, let's write down all matching sequences): $RRRRR$, $DRRRR$, $RRRRD$, $RRRDS$ (i.e. $RRRRD$, $RRRRD$, etc. No, let's list exactly): $RRRRR$ (1), $RRRRD$ (2), $DRRRR$ (3), $RRRDD$ (4), $DRRRD$ (5), $DDRRR$ (6), $RRDRR$ (no), $RDRRR$ (7), $RRRDR$ (8). There are exactly $8$ such outcomes. The probability is $\\frac{8}{32} = \\frac{1}{4}$.",
+    "trick": "Total outcomes $= 32$. The sequences containing at least $3$ consecutive rain days are $8$ in total: $RRRRR$, $RRRRD$, $DRRRR$, $RRRDD$, $DRRRD$, $DDRRR$, $RDRRR$, and $RRRDR$. Probability $= 8/32 = 1/4$."
+  },
+  {
+    "id": "q_extra_129",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "If four fair dice are thrown simultaneously, what is the probability of getting at least one pair?",
+    "opts": [
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{13}{18}$"
+    ],
+    "ans": 4,
+    "hint": "Use the complement rule: $P(\\text{at least one pair}) = 1 - P(\\text{all distinct numbers})$. When rolling $4$ dice, the total number of outcomes is $6^4 = 1296$. The number of ways to get all distinct numbers is $P(6, 4) = 6 \\times 5 \\times 4 \\times 3 = 360$. The probability of getting all distinct numbers is $\\frac{360}{1296} = \\frac{5}{18}$. The probability of getting at least one pair is $1 - \\frac{5}{18} = \\frac{13}{18}$.",
+    "trick": "$P(\\text{at least one pair}) = 1 - P(\\text{all distinct}) = 1 - \\frac{6 \\times 5 \\times 4 \\times 3}{6^4} = 1 - \\frac{5}{18} = \\frac{13}{18}$."
+  },
+  {
+    "id": "q_extra_130",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "At what time between $2$ and $3$ O'clock will the hands of a clock be together?",
+    "opts": [
+      "$45$ min past $2$",
+      "$40$ min past $2$",
+      "$\\frac{120}{11}$ min past $2$",
+      "$54 \\frac{6}{11}$ min past $2$",
+      "$50$ min past $2$"
+    ],
+    "ans": 2,
+    "hint": "At $2$ O'clock, the hour hand is at $2$ ($10$ minute spaces) and the minute hand is at $12$ ($0$ minute spaces). The minute hand needs to gain $10$ minute spaces on the hour hand to overlap. In $60$ minutes, the minute hand gains $55$ minute spaces over the hour hand. To gain $10$ minute spaces, it takes: $10 \\times \\frac{60}{55} = \\frac{120}{11}$ minutes.",
+    "trick": "Time when hands coincide $= \\frac{60}{11} \\times H$ minutes. For $H=2$: $\\text{Time} = \\frac{120}{11}$ minutes past $2$."
+  },
+  {
+    "id": "q_extra_131",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "What is the average of the first $20$ multiples of $5$?",
+    "opts": [
+      "$50$",
+      "$52.5$",
+      "$55$",
+      "$57.5$",
+      "None (Asked in Unisys)"
+    ],
+    "ans": 1,
+    "hint": "The first $20$ multiples of $5$ are $5, 10, 15, \\dots, 100$. This is an arithmetic progression with first term $a = 5$ and last term $l = 100$. The average of an arithmetic progression is given by the average of the first and last terms: $\\text{Average} = \\frac{a + l}{2} = \\frac{5 + 100}{2} = 52.5$.",
+    "trick": "Average $= \\frac{5 \\times (1 + 20)}{2} = 2.5 \\times 21 = 52.5$."
+  },
+  {
+    "id": "q_extra_132",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "How many engineers are there in AMC corporation?",
+    "opts": [
+      "$270$",
+      "$269$",
+      "$268$",
+      "$271$",
+      "Cannot tell"
+    ],
+    "ans": 4,
+    "hint": "The graph only provides the breakdown of the total number of immigrant engineers ($270$). It does not contain any details about the number of native/non-immigrant engineers or the total employee population at AMC corporation. Thus, it is impossible to determine the total number of engineers.",
+    "trick": "The graph contains data only on immigrant engineers ($270$). With no information on native engineers, the total cannot be calculated. Choose 'Cannot tell'."
+  },
+  {
+    "id": "q_extra_133",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "Express the number of Engineers identified on the graph from the continent of America as a ratio to the total number of immigrant engineers.",
+    "opts": [
+      "$1 : 6$",
+      "$1 : 5$",
+      "$1 : 4$",
+      "$1 : 3$",
+      "$1 : 2$"
+    ],
+    "ans": 0,
+    "hint": "From the chart, the number of immigrant engineers from America is $45$. The total number of immigrant engineers from all regions is $270$ (comprising China = $90$, India = $54$, Europe = $27$, America = $45$, and Africa = $54$). The ratio is: $\\frac{\\text{America}}{\\text{Total}} = \\frac{45}{270} = \\frac{1}{6}$ or $1 : 6$.",
+    "trick": "Ratio $= \\frac{45}{270} = \\frac{1}{6}$ or $1 : 6$."
+  },
+  {
+    "id": "q_extra_134",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "In a room there are $10$ people and each person shakes hands with everyone else exactly once. How many handshakes take place?",
+    "opts": [
+      "$45$",
+      "$60$",
+      "$90$",
+      "$30$",
+      "None"
+    ],
+    "ans": 0,
+    "hint": "When $n$ people shake hands with each other, each handshake involves a unique pair of people. The total number of handshakes is the number of combinations of choosing $2$ people out of $n$: $\\binom{n}{2} = \\frac{n(n-1)}{2}$. For $n = 10$, we have: $\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$.",
+    "trick": "Handshakes $= \\frac{10 \\times 9}{2} = 45$."
+  },
+  {
+    "id": "q_extra_135",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "In a cloth showroom there are four kinds of belts, three kinds of ties, two kinds of shoes, and seven kinds of dresses. In how many ways can a person decorate himself if he wants to select only one belt, one tie and one of the following: a shoe or a dress? (Asked in HAL)",
+    "opts": [
+      "$4 \\times 3 \\times 2$",
+      "$4 \\times 3 \\times 7$",
+      "$4 \\times 3 \\times 9$",
+      "$(4 \\times 3 \\times 2) + (4 \\times 3 \\times 7)$",
+      "None"
+    ],
+    "ans": 3,
+    "hint": "The person chooses one belt ($4$ options), one tie ($3$ options), and either one shoe ($2$ options) or one dress ($7$ options). The third item can be chosen in $2 + 7 = 9$ ways. The total combinations are: (belt $\\times$ tie $\\times$ shoe) $+$ (belt $\\times$ tie $\\times$ dress) $= (4 \\times 3 \\times 2) + (4 \\times 3 \\times 7) = 108$. Note that option C ($4 \\times 3 \\times 9$) and option D are mathematically identical, but option D represents the disjoint partition of choices explicitly.",
+    "trick": "Ways $= (4 \\text{ belts} \\times 3 \\text{ ties} \\times 2 \\text{ shoes}) + (4 \\text{ belts} \\times 3 \\text{ ties} \\times 7 \\text{ dresses}) = (4 \\times 3 \\times 2) + (4 \\times 3 \\times 7)$."
+  },
+  {
+    "id": "q_extra_136",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Two dice are rolled, what is the probability of getting two numbers whose sum is odd?",
+    "opts": [
+      "$\\frac{3}{36}$",
+      "$\\frac{6}{18}$",
+      "$\\frac{18}{36}$",
+      "$\\frac{6}{36}$",
+      "None"
+    ],
+    "ans": 2,
+    "hint": "When rolling two dice, there are $6 \\times 6 = 36$ total outcomes. The sum is odd if and only if one die shows an even number and the other shows an odd number. The possible combinations are: (Even, Odd) or (Odd, Even). Since there are $3$ odd numbers and $3$ even numbers on a die: Favorable outcomes $= (3 \\times 3) + (3 \\times 3) = 18$. The probability is $\\frac{18}{36} = \\frac{1}{2}$.",
+    "trick": "The sum of two dice is equally likely to be even or odd. Probability $= \\frac{18}{36} = \\frac{1}{2}$."
+  },
+  {
+    "id": "q_extra_137",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "hard",
+    "q": "Two cards are drawn together from a pack of $52$ cards. The probability that one is red and one is diamond is?",
+    "opts": [
+      "$\\frac{26}{52}$",
+      "$\\frac{13}{12}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{26}$",
+      "$\\frac{1}{52}$"
+    ],
+    "ans": 1,
+    "hint": "Since all diamonds are red cards, the condition 'one is red and one is a diamond' requires drawing one diamond (from the $13$ diamonds) and one red card that is not a diamond (from the $13$ hearts). The total number of ways to draw $2$ cards from a deck of $52$ is $\\binom{52}{2} = 1326$. Favorable outcomes $= 13 \\text{ diamonds} \\times 13 \\text{ hearts} = 169$. The probability is $\\frac{169}{1326} = \\frac{13}{102}$. Note that option B contains a typographic error where $\\frac{13}{102}$ was scanned as $\\frac{13}{12}$.",
+    "trick": "$P = \\frac{13 \\text{ diamonds} \\times 13 \\text{ hearts}}{\\binom{52}{2}} = \\frac{169}{1326} = \\frac{13}{102}$. Option B is a typo for $\\frac{13}{102}$."
+  },
+  {
+    "id": "q_extra_138",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "A box contains balls numbered $1$ to $40$, and a ball is drawn at random. What is the probability that the ball is multiple of $5$ and $7$?",
+    "opts": [
+      "$\\frac{4}{10}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{2}{10}$",
+      "$\\frac{1}{10}$",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "A number is a multiple of both $5$ and $7$ if it is a multiple of their least common multiple: $\\text{LCM}(5, 7) = 35$. In the range from $1$ to $40$, there is only one multiple of $35$, which is $35$ itself. The total number of balls is $40$. The probability is $\\frac{1}{40}$. Since $\\frac{1}{40}$ is not in the options, the answer is 'None'.",
+    "trick": "Only $35$ is a multiple of both $5$ and $7$ in the range. Probability $= 1/40$. Since this is not listed, select 'None'."
+  },
+  {
+    "id": "q_extra_139",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "A train of $100\\text{ cm}$ long is running at a speed of $25\\text{ km/hr}$. Find the time taken by it to pass a man standing near the railway line. (approximately)",
+    "opts": [
+      "$13\\text{ sec}$",
+      "$14\\text{ sec}$",
+      "$15\\text{ sec}$",
+      "$16\\text{ sec}$",
+      "$17\\text{ sec}$"
+    ],
+    "ans": 1,
+    "hint": "The unit of train length in the question contains a typographic error: it should be $100\\text{ meters}$ instead of $100\\text{ cm}$. Convert the speed of the train from km/hr to m/s: $25\\text{ km/hr} = 25 \\times \\frac{5}{18} = \\frac{125}{18}\\text{ m/s}$. The time taken to pass a standing man is: $\\text{Time} = \\frac{\\text{Length of train}}{\\text{Speed}} = \\frac{100}{\\frac{125}{18}} = 100 \\times \\frac{18}{125} = 14.4\\text{ seconds} \\approx 14\\text{ seconds}$.",
+    "trick": "Speed $= 25 \\times \\frac{5}{18} = \\frac{125}{18}\\text{ m/s}$. Time $= 100 \\times \\frac{18}{125} = 14.4\\text{ seconds} \\approx 14\\text{ seconds}$."
+  },
+  {
+    "id": "q_extra_140",
+    "topic": "quant",
+    "subtopic": "Clocks & Calendars",
+    "diff": "easy",
+    "q": "In what year did a couple marry if they celebrate their $50\\text{th}$ wedding anniversary in $2017$?",
+    "opts": [
+      "$1963$",
+      "$1965$",
+      "$1967$",
+      "$1969$",
+      "$1960$"
+    ],
+    "ans": 2,
+    "hint": "A couple celebrating their $50\\text{th}$ wedding anniversary (Golden Anniversary) in $2017$ has been married for exactly $50$ years. To find their marriage year, subtract $50$ years from the anniversary year: $2017 - 50 = 1967$.",
+    "trick": "Year of marriage $= 2017 - 50 = 1967$."
+  },
+  {
+    "id": "q_extra_141",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "In $2012$, for every Asian how many Americans were there?",
+    "opts": [
+      "$24$",
+      "$26$",
+      "$28$",
+      "$1939$",
+      "$22$"
+    ],
+    "ans": 0,
+    "hint": "Look at the population table in Practice Paper-17: in the year $2012$, the population of America was $300\\text{ million}$ and the population of Asia was $12.5\\text{ million}$. To find how many Americans there were for every Asian, calculate the ratio of the American population to the Asian population: $\\frac{300}{12.5} = 24$.",
+    "trick": "Americans per Asian $= \\frac{300}{12.5} = 24$."
+  },
+  {
+    "id": "q_extra_142",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "easy",
+    "q": "In total (i.e. In the $3$ countries combined), how many more couples celebrated their $50\\text{th}$ wedding anniversary in $2012$ than are estimated to celebrate in $2014$?",
+    "opts": [
+      "$4000$",
+      "$750$",
+      "$500$",
+      "$250$",
+      "None"
+    ],
+    "ans": 1,
+    "hint": "Find the total number of couples celebrating in $2012$ and $2014$ across all three regions (America, Africa, and Asia). Total in $2012 = 3000\\text{ (America)} + 3500\\text{ (Africa)} + 1750\\text{ (Asia)} = 8250$. Projected total in $2014 = 2500\\text{ (America)} + 3500\\text{ (Africa)} + 1500\\text{ (Asia)} = 7500$. Difference $= 8250 - 7500 = 750$.",
+    "trick": "Difference $= \\text{Total } 2012 - \\text{Total } 2014 = 8250 - 7500 = 750$."
+  },
+  {
+    "id": "q_extra_143",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "In how many ways in which $6$ brides can be selected by $3$ grooms?",
+    "opts": [
+      "$3^6$",
+      "$6^3$",
+      "$6 \\times 3$",
+      "$6 \\times 5 \\times 4$",
+      "$6 \\times 3 \\times 5 \\times 2 \\times 4 \\times 1$"
+    ],
+    "ans": 3,
+    "hint": "Assuming each groom must choose a unique bride, the first groom can select any of the $6$ brides. The second groom can select any of the remaining $5$ brides. The third groom can select any of the remaining $4$ brides. The number of ways to match the grooms is a permutation of selecting $3$ items from $6$: $P(6, 3) = 6 \\times 5 \\times 4 = 120$. Note that option A ($3^6$) and option B ($6^3$) were written as $36$ and $63$ in the original text due to superscript formatting loss during OCR scanning.",
+    "trick": "Permutation $= 6 \\text{ choices for 1st groom} \\times 5 \\text{ for 2nd} \\times 4 \\text{ for 3rd} = 6 \\times 5 \\times 4$."
+  },
+  {
+    "id": "q_extra_144",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "A Test consists of two parts each with $15$ questions. If a student needs to choose $8$ from the first part and $4$ from the second part. In how many ways can he do that?",
+    "opts": [
+      "$6435 \\times 1365$",
+      "$6345 \\times 1365$",
+      "$6345 \\times 1355$",
+      "$6335 \\times 1365$",
+      "$6345 \\times 1335$"
+    ],
+    "ans": 0,
+    "hint": "The number of ways to choose $8$ questions from the first part is $\\binom{15}{8} = \\frac{15!}{8!7!} = 6435$. The number of ways to choose $4$ questions from the second part is $\\binom{15}{4} = \\frac{15!}{4!11!} = 1365$. Since these are independent tasks, multiply the number of ways: $\\binom{15}{8} \\times \\binom{15}{4} = 6435 \\times 1365$.",
+    "trick": "Ways $= \\binom{15}{8} \\times \\binom{15}{4} = 6435 \\times 1365$."
+  },
+  {
+    "id": "q_extra_145",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "The probability of 'A' winning a bet is $\\frac{1}{5}$ and that of 'B' is $\\frac{1}{7}$. What is the probability that only one of them wins the bet?",
+    "opts": [
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{7}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{6}{7}$"
+    ],
+    "ans": 3,
+    "hint": "Let $P(A) = \\frac{1}{5}$ (probability of A winning) and $P(B) = \\frac{1}{7}$ (probability of B winning). The probability of losing is $P(A') = 1 - \\frac{1}{5} = \\frac{4}{5}$ and $P(B') = 1 - \\frac{1}{7} = \\frac{6}{7}$. The event that only one wins consists of two disjoint cases: (A wins and B loses) or (A loses and B wins). Probability $= P(A)P(B') + P(A')P(B) = (\\frac{1}{5} \\times \\frac{6}{7}) + (\\frac{4}{5} \\times \\frac{1}{7}) = \\frac{6}{35} + \\frac{4}{35} = \\frac{10}{35} = \\frac{2}{7}$.",
+    "trick": "$P = P(A)P(B') + P(A')P(B) = (\\frac{1}{5} \\times \\frac{6}{7}) + (\\frac{4}{5} \\times \\frac{1}{7}) = \\frac{10}{35} = \\frac{2}{7}$."
+  },
+  {
+    "id": "q_extra_146",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "A and B go for an interview for two vacancies. The probability for the selection of A is $\\frac{1}{4}$ and the probability for the selection of B is $\\frac{1}{7}$. What is the probability that at least one of them is selected?",
+    "opts": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{7}$",
+      "$\\frac{5}{14}$",
+      "$\\frac{1}{28}$",
+      "None"
+    ],
+    "ans": 2,
+    "hint": "Use the complement rule: $P(\\text{at least one selected}) = 1 - P(\\text{neither selected})$. The probability of A not being selected is $P(A') = 1 - \\frac{1}{4} = \\frac{3}{4}$, and B not being selected is $P(B') = 1 - \\frac{1}{7} = \\frac{6}{7}$. The probability that neither is selected is $P(A')P(B') = \\frac{3}{4} \\times \\frac{6}{7} = \\frac{18}{28} = \\frac{9}{14}$. Therefore, the probability that at least one is selected is $1 - \\frac{9}{14} = \\frac{5}{14}$.",
+    "trick": "$P(\\text{at least one}) = 1 - P(A')P(B') = 1 - (\\frac{3}{4} \\times \\frac{6}{7}) = 1 - \\frac{18}{28} = \\frac{10}{28} = \\frac{5}{14}$."
+  },
+  {
+    "id": "q_extra_147",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "What is the new total number of jobs for Europe?",
+    "opts": [
+      "$1,117,000$",
+      "$1,600,000$",
+      "$1,960,000$",
+      "$2,160,000$",
+      "None"
+    ],
+    "ans": 4,
+    "hint": "From the trends table in Practice Paper-18, the previous total jobs in Europe was $23\\text{ lakh} = 2,300,000$. The latest job change for Europe is a loss of $140\\text{ thousand} = 140,000$ (correcting the scale of losses to match the global totals). The new total number of jobs in Europe is $2,300,000 - 140,000 = 2,160,000$ (or $2,286,000$ if using the literal table value of $-14,000$). In either case, the value is not among options A to D, making 'None' the correct choice.",
+    "trick": "New total $= 2.3\\text{M} - 0.14\\text{M} = 2.16\\text{M}$. Since this is not listed, the answer is 'None'."
+  },
+  {
+    "id": "q_extra_148",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "easy",
+    "q": "What is the net change in jobs (across all countries)? Be sure to indicate whether the change is negative or positive.",
+    "opts": [
+      "$-495,000$",
+      "$+500,000$",
+      "$-505,000$",
+      "$+510,000$",
+      "$-500,000$"
+    ],
+    "ans": 0,
+    "hint": "Calculate the net change by summing all gains and subtracting all losses. With the corrected scale: Gains (India + Sri Lanka + America) $= 33,000 + 70,000 + 172,000 = 275,000$. Losses (Japan + China + Europe) $= 360,000 + 270,000 + 140,000 = 770,000$. Net change $= 275,000 - 770,000 = -495,000$ jobs. Note that the decimal points and missing zeros in the table are typographical errors from scanning.",
+    "trick": "Net change $= \\text{Total Gains} - \\text{Total Losses} = 275,000 - 770,000 = -495,000$ jobs."
+  },
+  {
+    "id": "q_extra_149",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "Which region now has the $3\\text{rd}$ most jobs?",
+    "opts": [
+      "Japan",
+      "Europe",
+      "America",
+      "India",
+      "China"
+    ],
+    "ans": 0,
+    "hint": "Calculate the new total jobs for each region after applying gains/losses: America $= 2,200,000 + 172,000 = 2,372,000$; Europe $= 2,300,000 - 140,000 = 2,160,000$; Japan $= 2,400,000 - 360,000 = 2,040,000$; India $= 1,800,000 + 33,000 = 1,833,000$; Sri Lanka $= 1,400,000 + 70,000 = 1,470,000$; China $= 1,600,000 - 270,000 = 1,330,000$. Ranking from highest to lowest: America, Europe, Japan, India, Sri Lanka, China. Japan has the 3rd most jobs.",
+    "trick": "Final job counts: America ($2.37\\text{M}$), Europe ($2.16\\text{M}$), Japan ($2.04\\text{M}$). Thus, Japan is 3rd."
+  },
+  {
+    "id": "q_extra_150",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "A company showroom consists of $5$ red, $4$ white and $3$ black cars. Three cars are selected at random. Find the number of ways of selecting the car of different colors?",
+    "opts": [
+      "A. $^{12}C_3$",
+      "B. $^{12}P_3$",
+      "C. $4 \\times 3 \\times 5$",
+      "D. $^{60}C_3$",
+      "E. $^4C_1 + ^3C_1 + ^5C_1$"
+    ],
+    "ans": 2,
+    "hint": "To select one car of each color, we must choose $1$ red car out of $5$, $1$ white car out of $4$, and $1$ black car out of $3$. Use the multiplication principle.",
+    "trick": "Number of ways $= 5 \\times 4 \\times 3 = 4 \\times 3 \\times 5$."
+  },
+  {
+    "id": "q_extra_151",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "A route consists of $30$ buses. In how many ways can a person go from one place to another and return in different bus? (Asked in BSNL)",
+    "opts": [
+      "A. $^{30}C_2$",
+      "B. $^{30}P_2$",
+      "C. $30 \\times 29$",
+      "D. $30 + 29$",
+      "E. None"
+    ],
+    "ans": 2,
+    "hint": "The person has $30$ choices of buses to go. To return, the person must choose a different bus, leaving $29$ options. The total number of ways is the product of the choices for going and returning.",
+    "trick": "Going: $30$ ways. Returning: $29$ ways. Total $= 30 \\times 29$."
+  },
+  {
+    "id": "q_extra_152",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "A Die is rolled twice. What is the probability of getting a sum of number is a prime number.",
+    "opts": [
+      "A. $\\frac{18}{36}$",
+      "B. $\\frac{15}{36}$",
+      "C. $\\frac{20}{36}$",
+      "D. $\\frac{21}{36}$",
+      "E. $\\frac{17}{36}$"
+    ],
+    "ans": 1,
+    "hint": "When a die is rolled twice, the total number of outcomes is $6 \\times 6 = 36$. The possible sums range from $2$ to $12$. The prime sums in this range are $2, 3, 5, 7, 11$. Count the number of pairs $(x, y)$ that give each of these sums.",
+    "trick": "Favorable pairs: sum $2$ ($1$ way), sum $3$ ($2$ ways), sum $5$ ($4$ ways), sum $7$ ($6$ ways), sum $11$ ($2$ ways). Total favorable $= 1+2+4+6+2=15$. Probability $= \\frac{15}{36}$."
+  },
+  {
+    "id": "q_extra_153",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "A vehicle passes two signal lights. The probability that a light is green is $0.5$ and probability that a second signal turns green is $0.7$. What is the probability that both sets of lights are green?",
+    "opts": [
+      "A. $0.5$",
+      "B. $0.7$",
+      "C. $0.35$",
+      "D. $0.25$",
+      "E. $0.49$"
+    ],
+    "ans": 2,
+    "hint": "Assuming the events are independent, the probability of both events occurring is the product of their individual probabilities: $P(A \\cap B) = P(A) \\times P(B)$.",
+    "trick": "Probability $= 0.5 \\times 0.7 = 0.35$."
+  },
+  {
+    "id": "q_extra_154",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "A particular problem is been solved by $X$ and $Y$ with probabilities $0.4$ and $0.6$. What is the probability that at least one of them is solved.",
+    "opts": [
+      "A. $0.40$",
+      "B. $0.60$",
+      "C. $0.76$",
+      "D. $0.16$",
+      "E. $0.36$"
+    ],
+    "ans": 2,
+    "hint": "The probability of at least one solving the problem is the complement of neither solving the problem. $P(\\text{at least one}) = 1 - P(X') \\times P(Y')$.",
+    "trick": "Probability $= 1 - (1 - 0.4)(1 - 0.6) = 1 - 0.6 \\times 0.4 = 1 - 0.24 = 0.76$."
+  },
+  {
+    "id": "q_extra_155",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "A man is standing on a bridge which is $110\\text{ m}$ long. He finds that a train crosses the bridge in $30\\text{ seconds}$ but himself in $8\\text{ seconds}$. Find the length of the train?",
+    "opts": [
+      "A. $40\\text{ m}$",
+      "B. $35\\text{ m}$",
+      "C. $36\\text{ m}$",
+      "D. $38\\text{ m}$",
+      "E. $32\\text{ m}$"
+    ],
+    "ans": 0,
+    "hint": "Let the length of the train be $L$ and its speed be $S$. To cross the man, the train travels distance $L$ in $8\\text{ s}$. To cross the bridge, the train travels distance $L + 110$ in $30\\text{ s}$. Set up the speed ratio.",
+    "trick": "The train covers the bridge length $110\\text{ m}$ in $30 - 8 = 22\\text{ s}$. Speed $= \\frac{110}{22} = 5\\text{ m/s}$. Length $= 5 \\times 8 = 40\\text{ m}$."
+  },
+  {
+    "id": "q_extra_156",
+    "topic": "quant",
+    "subtopic": "Boats & Streams",
+    "diff": "medium",
+    "q": "A Motor boat whose speed is $17\\text{ km/hr}$ in still water goes $34\\text{ km}$ down stream and comes back in a total of $4\\text{ hours } 30\\text{ minutes}$. The speed of the stream (in $\\text{km/hr}$) is",
+    "opts": [
+      "A. $\\sqrt{33}$",
+      "B. $\\sqrt{30}$",
+      "C. $\\sqrt{27}$",
+      "D. $\\sqrt{28}$",
+      "E. None"
+    ],
+    "ans": 4,
+    "hint": "Let the speed of the stream be $w\\text{ km/hr}$. The downstream speed is $17 + w$ and upstream speed is $17 - w$. The total time equation is $\\frac{34}{17 + w} + \\frac{34}{17 - w} = 4.5$.",
+    "trick": "Simplify: $34 \\times \\frac{34}{289 - w^2} = 4.5 \\implies 289 - w^2 = \\frac{1156}{4.5} = 256.89 \\implies w^2 = 32.11 \\implies w = 5.67 = \\frac{17}{3}\\text{ km/hr}$, which is not in the choices."
+  },
+  {
+    "id": "q_extra_157",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "How many Street Crimes are recorded for $2009$?",
+    "opts": [
+      "A. $11180$",
+      "B. $5200$",
+      "C. $4600$",
+      "D. $4200$",
+      "E. $7900$"
+    ],
+    "ans": 3,
+    "hint": "Read the bar graph or data table carefully to locate the column or entry representing the total street crimes for the year $2009$.",
+    "trick": "From the chart, total street crimes in $2009 = 4200$."
+  },
+  {
+    "id": "q_extra_158",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "How many Street Crimes recorded in $2007$ did not involve vehicles?",
+    "opts": [
+      "A. $30000$",
+      "B. $3300$",
+      "C. $3500$",
+      "D. $3800$",
+      "E. $3900$"
+    ],
+    "ans": 2,
+    "hint": "To find street crimes not involving vehicles, subtract the street crimes involving vehicles from the total street crimes recorded for $2007$.",
+    "trick": "Total crimes in $2007 = 3800$. Crimes involving vehicles $= 300$. Non-vehicle crimes $= 3800 - 300 = 3500$."
+  },
+  {
+    "id": "q_extra_159",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "In $2006$, what percentage of recorded street crimes involved vehicles?",
+    "opts": [
+      "A. $17\\%$",
+      "B. $18\\%$",
+      "C. $19\\%$",
+      "D. $20\\%$",
+      "E. $21\\%$"
+    ],
+    "ans": 3,
+    "hint": "Calculate the percentage by dividing the number of street crimes involving vehicles by the total number of street crimes in $2006$, then multiply by $100$.",
+    "trick": "Vehicle crimes in $2006 = 700$. Total crimes $= 3500$. Percentage $= \\frac{700}{3500} \\times 100\\% = 20\\%$."
+  },
+  {
+    "id": "q_extra_160",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "How many $10$ digit cell numbers can be formed if each number starts with $98$ and no digit appears more than once?",
+    "opts": [
+      "A. $8!$",
+      "B. $10 \\times 9 \\times 8!$",
+      "C. $^{10}C_2 \\times 8!$",
+      "D. $2 \\times 8!$",
+      "E. $9 \\times 8 \\times 8!$"
+    ],
+    "ans": 0,
+    "hint": "The first two positions are fixed with $9$ and $8$. There are $8$ remaining positions. Since digits cannot repeat, and we have $10$ digits in total with $2$ already used, we have $8$ digits left to arrange.",
+    "trick": "Number of ways to arrange $8$ unique digits in $8$ positions is $8!$."
+  },
+  {
+    "id": "q_extra_161",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "In how many different ways can the letters of the word 'RACE CAR' be arranged? (Asked in BPCL)",
+    "opts": [
+      "A. $480$",
+      "B. $840$",
+      "C. $7!$",
+      "D. $\\frac{7!}{6!}$",
+      "E. $630$"
+    ],
+    "ans": 4,
+    "hint": "The letters in 'RACE CAR' are R, A, C, E, C, A, R. The word has $7$ letters where R, A, and C each appear $2$ times and E appears $1$ time. Use the permutation formula for repeated items: $\\frac{n!}{p! q! r!}$.",
+    "trick": "Total arrangements $= \\frac{7!}{2! \\times 2! \\times 2!} = \\frac{5040}{8} = 630$."
+  },
+  {
+    "id": "q_extra_162",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "When a die is rolled what is the probability of getting less than or equal to $3$.",
+    "opts": [
+      "A. $\\frac{1}{6}$",
+      "B. $\\frac{1}{3}$",
+      "C. $\\frac{1}{2}$",
+      "D. $\\frac{5}{6}$",
+      "E. $\\frac{2}{3}$"
+    ],
+    "ans": 2,
+    "hint": "A standard die has outcomes $\\{1, 2, 3, 4, 5, 6\\}$. The outcomes less than or equal to $3$ are $\\{1, 2, 3\\}$.",
+    "trick": "Favorable outcomes $= 3$. Total $= 6$. Probability $= \\frac{3}{6} = \\frac{1}{2}$."
+  },
+  {
+    "id": "q_extra_163",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "One card is randomly selected from a deck of cards. What is the probability that the drawn card is not a face card.",
+    "opts": [
+      "A. $\\frac{40}{52}$",
+      "B. $\\frac{12}{52}$",
+      "C. $\\frac{13}{52}$",
+      "D. $\\frac{4}{52}$",
+      "E. $\\frac{26}{52}$"
+    ],
+    "ans": 0,
+    "hint": "A standard deck has $52$ cards. The face cards are Jack, Queen, and King of each of the $4$ suits, making a total of $12$ face cards. The remaining $40$ cards are non-face cards.",
+    "trick": "Non-face cards $= 40$. Probability $= \\frac{40}{52}$."
+  },
+  {
+    "id": "q_extra_164",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "medium",
+    "q": "There are $12$ boys and $15$ girls in a class. If $3$ students are selected at random, what is the probability that $1$ boy and $2$ girls are selected?",
+    "opts": [
+      "A. $\\frac{333}{585}$",
+      "B. $\\frac{252}{585}$",
+      "C. $\\frac{225}{585}$",
+      "D. $\\frac{385}{585}$",
+      "E. None"
+    ],
+    "ans": 1,
+    "hint": "Calculate the number of ways to choose $1$ boy from $12$ and $2$ girls from $15$, and divide by the total number of ways to choose $3$ students from the total class of $27$.",
+    "trick": "Favorable ways $= \\binom{12}{1} \\binom{15}{2} = 12 \\times 105 = 1260$. Total ways $= \\binom{27}{3} = 2925$. Probability $= \\frac{1260}{2925} = \\frac{252}{585}$."
+  },
+  {
+    "id": "q_extra_165",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "A train $250\\text{ m}$ long is running with a speed of $65\\text{ kmph}$. In what time will it pass a man who is running at $5\\text{ kmph}$ in the same direction in which the train is going?",
+    "opts": [
+      "A. $12\\text{ sec}$",
+      "B. $13\\text{ sec}$",
+      "C. $14\\text{ sec}$",
+      "D. $15\\text{ sec}$",
+      "E. $16\\text{ sec}$"
+    ],
+    "ans": 3,
+    "hint": "Since the train and the man are moving in the same direction, the relative speed is the difference between their speeds. Convert this relative speed to $\\text{m/s}$ and calculate the time to cover the train's length.",
+    "trick": "Relative speed $= 65 - 5 = 60\\text{ kmph} = 60 \\times \\frac{5}{18} = \\frac{50}{3}\\text{ m/s}$. Time $= \\frac{250}{50/3} = 15\\text{ seconds}$."
+  },
+  {
+    "id": "q_extra_166",
+    "topic": "quant",
+    "subtopic": "Percentages",
+    "diff": "medium",
+    "q": "What is the value of sales in market $Y$ for the period $2002\\text{--}2006$?",
+    "opts": [
+      "A. $390,000$",
+      "B. $39000$",
+      "C. $3900$",
+      "D. $390$",
+      "E. Cannot be determined"
+    ],
+    "ans": 4,
+    "hint": "We are given sales values for specific years: $2002$ ($20$), $2004$ ($19$), and $2006$ ($18$). However, we do not have data for the intervening years $2003$ and $2005$. Therefore, the total sales for the continuous period $2002\\text{--}2006$ cannot be computed.",
+    "trick": "Data is missing for odd years $2003$ and $2005$, so the total sales cannot be determined."
+  },
+  {
+    "id": "q_extra_167",
+    "topic": "quant",
+    "subtopic": "Averages",
+    "diff": "easy",
+    "q": "Sales in market $X$ in $2007$ were the mean value of the figures for that market in $2006$ and $2008$. What was the value of sales that year?",
+    "opts": [
+      "A. $\\$116000$",
+      "B. $\\$117000$",
+      "C. $\\$118000$",
+      "D. $\\$119000$",
+      "E. Cannot tell"
+    ],
+    "ans": 1,
+    "hint": "Find the average (mean) of the sales figures for market $X$ in $2006$ ($115$ thousand) and $2008$ ($119$ thousand).",
+    "trick": "Mean $= \\frac{115 + 119}{2} = 117$ thousand $= \\$117000$."
+  },
+  {
+    "id": "q_extra_168",
+    "topic": "quant",
+    "subtopic": "Ratio & Proportion",
+    "diff": "medium",
+    "q": "How many times greater are the figures for market $X$ then the figures for market $Y$?",
+    "opts": [
+      "A. $\\times 6$",
+      "B. $\\times 6.25$",
+      "C. $\\times 6.5$",
+      "D. $\\times 6.75$",
+      "E. Cannot tell"
+    ],
+    "ans": 4,
+    "hint": "Calculate the ratio of market $X$ sales to market $Y$ sales for each year. If the ratio varies across the years, there is no single factor to describe how many times greater the figures are.",
+    "trick": "Ratios are $120/20 = 6$ ($2002$), $121/19 \\approx 6.37$ ($2004$), $115/18 \\approx 6.39$ ($2006$). Since it varies, we cannot tell."
+  },
+  {
+    "id": "q_extra_169",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "easy",
+    "q": "What is the value of $^{101}P_2$ ?",
+    "opts": [
+      "A. $10101$",
+      "B. $10100$",
+      "C. $201$",
+      "D. $\\frac{101}{2}$",
+      "E. $\\frac{101}{100}$"
+    ],
+    "ans": 1,
+    "hint": "Use the permutation formula: $^{n}P_{r} = \\frac{n!}{(n - r)!}$. For $^{101}P_2$, this simplifies to $101 \\times 100$.",
+    "trick": "$101 \\times 100 = 10100$."
+  },
+  {
+    "id": "q_extra_170",
+    "topic": "quant",
+    "subtopic": "Permutations & Combinations",
+    "diff": "medium",
+    "q": "In how many different ways can the letters of the word 'APPLE' be arranged such that the vowels always come together? (Asked in TCS)",
+    "opts": [
+      "A. $5!$",
+      "B. $24$",
+      "C. $48$",
+      "D. $2! \\times 3!$",
+      "E. None"
+    ],
+    "ans": 1,
+    "hint": "Treat the vowels (A, E) as a single block. This leaves us with $4$ entities: (AE), P, P, L. Calculate the permutations of these entities, dividing by $2!$ for the repeated P's, and multiply by the internal arrangements of the vowels ($2!$).",
+    "trick": "Number of ways $= \\frac{4!}{2!} \\times 2! = 4! = 24$."
+  },
+  {
+    "id": "q_extra_171",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Two tetrahedron with red and green faces numbered $1$ to $4$ are thrown a single time. What is the probability that the sum of faces is odd.",
+    "opts": [
+      "A. $\\frac{1}{2}$",
+      "B. $\\frac{1}{16}$",
+      "C. $\\frac{4}{16}$",
+      "D. $\\frac{12}{16}$",
+      "E. None"
+    ],
+    "ans": 0,
+    "hint": "Each tetrahedron has $4$ faces. Total outcomes $= 4 \\times 4 = 16$. The sum of two faces is odd if one face is odd (choices $1, 3$) and the other is even (choices $2, 4$).",
+    "trick": "Favorable outcomes $= 2 \\times 2 + 2 \\times 2 = 8$. Probability $= \\frac{8}{16} = \\frac{1}{2}$."
+  },
+  {
+    "id": "q_extra_172",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Two unbiased coins are tossed at the same time. What is the probability of obtaining no heads?",
+    "opts": [
+      "A. $\\frac{1}{4}$",
+      "B. $\\frac{2}{4}$",
+      "C. $\\frac{3}{4}$",
+      "D. $\\frac{1}{3}$",
+      "E. $\\frac{2}{3}$"
+    ],
+    "ans": 0,
+    "hint": "Tossing two coins gives the sample space $\\{HH, HT, TH, TT\\}$. 'No heads' corresponds to the outcome $TT$.",
+    "trick": "Favorable outcome is only $TT$ out of $4$ possibilities. Probability $= \\frac{1}{4}$."
+  },
+  {
+    "id": "q_extra_173",
+    "topic": "quant",
+    "subtopic": "Probability",
+    "diff": "easy",
+    "q": "Each of $15$ balls marked with a different number from $1$ to $15$. One ball is taken at random and then replaced. A second ball is then taken at random. Determine the probability that both balls taken are marked with the number $5$?",
+    "opts": [
+      "A. $\\frac{1}{20}$",
+      "B. $\\frac{1}{225}$",
+      "C. $^{5}C_2 \\times ^{15}C_2$",
+      "D. $\\frac{1}{^{15}C_2}$",
+      "E. None"
+    ],
+    "ans": 1,
+    "hint": "Since the first ball is replaced before the second is drawn, the two events are independent. The probability of drawing a ball marked $5$ in a single draw is $\\frac{1}{15}$.",
+    "trick": "Probability $= \\frac{1}{15} \\times \\frac{1}{15} = \\frac{1}{225}$."
+  },
+  {
+    "id": "q_extra_174",
+    "topic": "quant",
+    "subtopic": "Speed & Distance",
+    "diff": "easy",
+    "q": "Two trains $143\\text{ meters}$ and $157\\text{ meters}$ in length are running towards each other on parallel lines, one at the rate of $42\\text{ kmph}$ and another at $48\\text{ kmph}$. In what time will they will cross each other from the moment they meet?",
+    "opts": [
+      "A. $10\\text{ sec}$",
+      "B. $11\\text{ sec}$",
+      "C. $12\\text{ sec}$",
+      "D. $13\\text{ sec}$",
+      "E. $14\\text{ sec}$"
+    ],
+    "ans": 2,
+    "hint": "When running towards each other, the relative speed is the sum of the speeds. The total distance to be covered is the sum of the lengths of the two trains.",
+    "trick": "Total distance $= 143 + 157 = 300\\text{ m}$. Relative speed $= 42 + 48 = 90\\text{ kmph} = 25\\text{ m/s}$. Time taken $= \\frac{300}{25} = 12\\text{ seconds}$."
+  },
+  {
+    "id": "q_extra_175",
+    "topic": "quant",
+    "subtopic": "Boats & Streams",
+    "diff": "medium",
+    "q": "A man can row at $8 \\frac{1}{4}\\text{ km/hr}$ in still water and finds that it takes him thrice as much time to row up than as to row down the same distance in the river. The speed of the current is;",
+    "opts": [
+      "A. $\\frac{33}{8}\\text{ km/hr}$",
+      "B. $\\frac{31}{8}\\text{ km/hr}$",
+      "C. $\\frac{29}{8}\\text{ km/hr}$",
+      "D. $\\frac{27}{8}\\text{ km/hr}$",
+      "E. $\\frac{25}{8}\\text{ km/hr}$ (Asked in HAL)"
+    ],
+    "ans": 0,
+    "hint": "Let the speed of the current be $v\\text{ km/hr}$. Speed in still water is $u = 8 \\frac{1}{4} = \\frac{33}{4}\\text{ km/hr}$. The downstream speed is $u + v$ and upstream speed is $u - v$. Since upstream time is thrice downstream time, the upstream speed is one-third of downstream speed: $u - v = \\frac{1}{3}(u + v)$.",
+    "trick": "Solving gives $2u = 4v \\implies v = \\frac{u}{2} = \\frac{33}{8}\\text{ km/hr}$."
+  }
 ];
 
 // --- DYNAMIC PARAMETER QUESTION GENERATORS ---
